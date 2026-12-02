@@ -1,0 +1,7 @@
+numpy==2.5.5
+sentence-transformers==6.3.0
+google-genai==3.6.1
+python-dotenv==1.2.4
+requests==2.34.2
+gtfs-realtime-bindings==3.0.0
+protobuf==7.36.2
