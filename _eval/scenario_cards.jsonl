@@ -1,0 +1,60 @@
+{"id": "c1", "text": "You're heading to home in Washington Heights and want to know if your train is running normally.", "category": "vague", "hint_routes": ["1"]}
+{"id": "c2", "text": "You take the 2 to get to a visit to the Bronx.", "category": "vague", "hint_routes": ["2"]}
+{"id": "c3", "text": "You're about to leave for work in Harlem and check your usual line, the 3, first.", "category": "vague", "hint_routes": ["3"]}
+{"id": "c4", "text": "Your commute today depends on the 4 getting you to work every morning.", "category": "vague", "hint_routes": ["4"]}
+{"id": "c5", "text": "You're running late for a weekend trip to the Bronx Zoo and need to know if the 5 is on schedule.", "category": "vague", "hint_routes": ["5"]}
+{"id": "c6", "text": "You're heading to an appointment on the Upper East Side and want to know if your train is running normally.", "category": "vague", "hint_routes": ["6"]}
+{"id": "c7", "text": "You take the 7 to get to a Mets game at Citi Field.", "category": "vague", "hint_routes": ["7"]}
+{"id": "c8", "text": "You're about to leave for JFK this weekend (switching to the AirTrain) and check your usual line, the A, first.", "category": "vague", "hint_routes": ["A"]}
+{"id": "c9", "text": "Your commute today depends on the B getting you to a day at Brighton Beach.", "category": "vague", "hint_routes": ["B"]}
+{"id": "c10", "text": "You're running late for work downtown and need to know if the C is on schedule.", "category": "vague", "hint_routes": ["C"]}
+{"id": "c11", "text": "You're heading to a Nets game at Barclays Center and want to know if your train is running normally.", "category": "vague", "hint_routes": ["D"]}
+{"id": "c12", "text": "You take the E to get to work in Midtown.", "category": "vague", "hint_routes": ["E"]}
+{"id": "c13", "text": "You're about to leave for a friend's place in Park Slope and check your usual line, the F, first.", "category": "vague", "hint_routes": ["F"]}
+{"id": "c14", "text": "Your commute today depends on the G getting you to a transfer connection in Brooklyn.", "category": "vague", "hint_routes": ["G"]}
+{"id": "c15", "text": "You're running late for the Rockaways for the day and need to know if the H is on schedule.", "category": "vague", "hint_routes": ["H"]}
+{"id": "c16", "text": "You're heading to a shift that starts early in Jamaica and want to know if your train is running normally.", "category": "vague", "hint_routes": ["J"]}
+{"id": "c17", "text": "You take the L to get to a night out in Williamsburg.", "category": "vague", "hint_routes": ["L"]}
+{"id": "c18", "text": "You're about to leave for work near Myrtle Ave and check your usual line, the M, first.", "category": "vague", "hint_routes": ["M"]}
+{"id": "c19", "text": "Your commute today depends on the N getting you to Coney Island on a hot day.", "category": "vague", "hint_routes": ["N"]}
+{"id": "c20", "text": "You're running late for class at Brooklyn College and need to know if the Q is on schedule.", "category": "vague", "hint_routes": ["Q"]}
+{"id": "c21", "text": "You're heading to get home to Bay Ridge and want to know if your train is running normally.", "category": "vague", "hint_routes": ["R"]}
+{"id": "c22", "text": "You take the SI to get to a trip to Staten Island.", "category": "vague", "hint_routes": ["SI"]}
+{"id": "c23", "text": "You're about to leave for work near Astoria and check your usual line, the W, first.", "category": "vague", "hint_routes": ["W"]}
+{"id": "c24", "text": "Your commute today depends on the Z getting you to work on an early shift.", "category": "vague", "hint_routes": ["Z"]}
+{"id": "c25", "text": "You're running late for your usual stop and need to know if the GS is on schedule.", "category": "vague", "hint_routes": ["GS"]}
+{"id": "c26", "text": "You're at 1 Av waiting for the L.", "category": "station", "hint_station": "1 Av", "hint_routes": ["L"]}
+{"id": "c27", "text": "You just got to 163 St-Amsterdam Av and need the A to keep moving.", "category": "station", "hint_station": "163 St-Amsterdam Av", "hint_routes": ["A", "C"]}
+{"id": "c28", "text": "You're transferring at 238 St and your connection is the 1.", "category": "station", "hint_station": "238 St", "hint_routes": ["1"]}
+{"id": "c29", "text": "You're at 46 St waiting for the E.", "category": "station", "hint_station": "46 St", "hint_routes": ["E", "F"]}
+{"id": "c30", "text": "You just got to 66 St and need the 1 to keep moving.", "category": "station", "hint_station": "66 St", "hint_routes": ["1", "2"]}
+{"id": "c31", "text": "You're transferring at 90 St and your connection is the 7.", "category": "station", "hint_station": "90 St", "hint_routes": ["7"]}
+{"id": "c32", "text": "You're at Between 161 St waiting for the D.", "category": "station", "hint_station": "161 St", "hint_routes": ["D"]}
+{"id": "c33", "text": "You just got to Buhre Av and need the 6 to keep moving.", "category": "station", "hint_station": "Buhre Av", "hint_routes": ["6"]}
+{"id": "c34", "text": "You're transferring at Court Sq-23 St and your connection is the E.", "category": "station", "hint_station": "Court Sq-23 St", "hint_routes": ["E"]}
+{"id": "c35", "text": "You're at Elmhurst Av waiting for the E.", "category": "station", "hint_station": "Elmhurst Av", "hint_routes": ["E", "F"]}
+{"id": "c36", "text": "You just got to For Broadway-Lafayette St and need the F to keep moving.", "category": "station", "hint_station": "Broadway-Lafayette St", "hint_routes": ["F"]}
+{"id": "c37", "text": "You're transferring at Freeman St and your connection is the 2.", "category": "station", "hint_station": "Freeman St", "hint_routes": ["2", "5"]}
+{"id": "c38", "text": "You're at Inwood-207 St waiting for the A.", "category": "station", "hint_station": "Inwood-207 St", "hint_routes": ["A", "B", "C", "D"]}
+{"id": "c39", "text": "You just got to Middle Village-Metropolitan Av and need the M to keep moving.", "category": "station", "hint_station": "Middle Village-Metropolitan Av", "hint_routes": ["M"]}
+{"id": "c40", "text": "You're transferring at Rector St and your connection is the N.", "category": "station", "hint_station": "Rector St", "hint_routes": ["N", "Q"]}
+{"id": "c41", "text": "You're at New Lots Av and wondering if anything's affecting your trip.", "category": "negative", "note": "station with no alert mention in this snapshot"}
+{"id": "c42", "text": "You're at Sheepshead Bay and wondering if anything's affecting your trip.", "category": "negative", "note": "station with no alert mention in this snapshot"}
+{"id": "c43", "text": "You're at Jefferson St and wondering if anything's affecting your trip.", "category": "negative", "note": "station with no alert mention in this snapshot"}
+{"id": "c44", "text": "You're at Bedford Av and wondering if anything's affecting your trip.", "category": "negative", "note": "station with no alert mention in this snapshot"}
+{"id": "c45", "text": "You're at Journal Square and wondering if anything's affecting your trip.", "category": "negative", "note": "station with no alert mention in this snapshot"}
+{"id": "c46", "text": "You're at Hoboken and wondering if anything's affecting your trip.", "category": "negative", "note": "station with no alert mention in this snapshot"}
+{"id": "c47", "text": "You're at Sutphin Blvd-Archer Av-JFK Airport and wondering if anything's affecting your trip.", "category": "negative", "note": "station with no alert mention in this snapshot"}
+{"id": "c48", "text": "You're waiting for an LIRR train at Penn Station.", "category": "negative", "note": "other transit system"}
+{"id": "c49", "text": "You take Metro-North from Grand Central every evening.", "category": "negative", "note": "other transit system"}
+{"id": "c50", "text": "You're commuting into the city on the PATH train from New Jersey.", "category": "negative", "note": "other transit system"}
+{"id": "c51", "text": "You're heading to NJ Transit's platform for your train home.", "category": "negative", "note": "other transit system"}
+{"id": "c52", "text": "You're checking the Staten Island Ferry schedule before heading out.", "category": "negative", "note": "other transit system"}
+{"id": "c53", "text": "You unlock a Citibike near your office instead of taking the subway today.", "category": "negative", "note": "other transit system"}
+{"id": "c54", "text": "You're riding the AirTrain to catch a flight out of JFK.", "category": "negative", "note": "other transit system"}
+{"id": "c55", "text": "You booked an Amtrak train leaving from Penn Station this afternoon.", "category": "negative", "note": "other transit system"}
+{"id": "c56", "text": "You're waiting on a city bus instead of the subway this morning.", "category": "negative", "note": "other transit system"}
+{"id": "c57", "text": "You scheduled an Access-A-Ride pickup for an appointment today.", "category": "negative", "note": "other transit system"}
+{"id": "c58", "text": "You're trying to figure out how much a subway ride costs right now.", "category": "negative", "note": "unrelated to alerts"}
+{"id": "c59", "text": "You want to know if your station accepts tap-to-pay.", "category": "negative", "note": "unrelated to alerts"}
+{"id": "c60", "text": "You're wondering what time the subway stops running overnight.", "category": "negative", "note": "unrelated to alerts"}

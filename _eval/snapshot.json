@@ -1,0 +1,1712 @@
+{
+  "fetched_at": "2026-11-24T03:06:48.543778+00:00",
+  "source_url": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
+  "num_alerts": 205,
+  "alerts": [
+    {
+      "id": "lmm:alert:277704:26",
+      "header_text": "Uptown [B][Q][R] trains are running with delays after we requested EMS assistance for someone in need at DeKalb Av.",
+      "description_text": null,
+      "routes": [
+        "B",
+        "Q",
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:alert:277707:26",
+      "header_text": "Uptown [1] trains are running with delays after we moved a train that had its brakes activated at Marble Hill-225 St.",
+      "description_text": "Uptown [1] trains have resumed making local stops from 207 St to Van Cortlandt Park-242 St.",
+      "routes": [
+        "1"
+      ]
+    },
+    {
+      "id": "lmm:alert:277708:26",
+      "header_text": "Woodlawn-bound [4] trains are delayed while we investigate why a train's brakes were activated near 149 St-Hostos.",
+      "description_text": null,
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36749",
+      "header_text": "Some entrance/exits at 59 St-Columbus Circle [1][A][B][C][D], 72 St [B][C], 72 St [1][2][3], 79 St [1], 81 St-Museum of Natural History [B][C], 86 St [1] and 86 St [B][C] will be closed",
+      "description_text": "Expect crowding at these locations and follow the instructions of NYPD personnel. Consider using other nearby stations as alternatives.\n\nWhat's happening?\nBalloon Inflation/Thanksgiving Day Parade",
+      "routes": [
+        "1",
+        "2",
+        "3",
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36748",
+      "header_text": "Some entrances/exits at 34 St-Penn Station [1][2][3], 59 St-Columbus Circle [A][C][D][1], and [D][F][N][Q][R] stations along 6 Av will be closed",
+      "description_text": "Expect crowding at these locations and follow the instructions of NYPD personnel. Consider using other nearby stations as alternatives.\n\nWhat's happening?\nThanksgiving Day Parade",
+      "routes": [
+        "1",
+        "2",
+        "3",
+        "A",
+        "C",
+        "D",
+        "F",
+        "N",
+        "Q",
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36725",
+      "header_text": "All [SIR] trains from Eltingville to Huguenot board from the St George-bound platform",
+      "description_text": "Boarding change includes Eltingville, Annadale, and Huguenot stations.\nWhat's happening?\nScheduled maintenance",
+      "routes": [
+        "SI"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36724",
+      "header_text": "All [SIR] trains from Eltingville to Huguenot board from the St George-bound platform",
+      "description_text": "Boarding change includes Eltingville, Annadale, and Huguenot stations.\nWhat's happening?\nScheduled maintenance",
+      "routes": [
+        "SI"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36685",
+      "header_text": "In Manhattan, [A] local skips 81 St-Museum of Natural History in both directions due to the Thanksgiving Day Parade",
+      "description_text": "Use 72 St or 86 St stations or the nearby 79 St  [1] station on Broadway.\n\nNote: [C] also skips this station in both directions from the start of service until 11 AM.",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36640",
+      "header_text": "In Manhattan, [F] skips 57 St in both directions during the Thanksgiving Day Parade",
+      "description_text": "Use the nearby 57 St-7 Av [N][Q][R] station.\nTransfer at 34 St-Herald Sq [F][N][Q][R] or Jackson Hts-Roosevelt Av [F][R]",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36639",
+      "header_text": "In Manhattan, [C] skips 81 St-Museum of Natural History in both directions during the Thanksgiving Day Parade",
+      "description_text": "Use 86 St on the [C] or the nearby 79 St  [1] station on Broadway.\n\nNote: [C] operates on a Sunday schedule for Thanksgiving Day.",
+      "routes": [
+        "C"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36635",
+      "header_text": "[S] 42 Street Shuttle runs more frequently during Thanksgiving morning",
+      "description_text": "We're providing additional service to get you to the Thanksgiving Day Parade.",
+      "routes": [
+        "GS"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36634",
+      "header_text": "[1] trains run more frequently during Thanksgiving morning",
+      "description_text": "We're providing additional service to get you to the Thanksgiving Day Parade.",
+      "routes": [
+        "1"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36632",
+      "header_text": "[SIR] Staten Island Railway operates on a Sunday schedule for Thanksgiving Day",
+      "description_text": "",
+      "routes": [
+        "SI"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36630",
+      "header_text": "[B] trains are not operating because subways are running on a Sunday schedule for Thanksgiving Day",
+      "description_text": "Take the [A] [C] [D] and [Q] .\n\nPlan your trip at new.mta.info\n\nCheck out our official apps.",
+      "routes": [
+        "B"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36629",
+      "header_text": "[W] trains are not operating because subways are running on a Sunday schedule for Thanksgiving Day",
+      "description_text": "Take the [N] or [R] instead.\n\nPlan your trip at new.mta.info\n\nCheck out our official apps.",
+      "routes": [
+        "W"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36627",
+      "header_text": "[Z] trains are not operating because subways are running on a Sunday schedule for Thanksgiving Day",
+      "description_text": "Take the [J] instead.\n\nPlan your trip at mta.info or use the MYmta app.",
+      "routes": [
+        "Z"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36622",
+      "header_text": "In Manhattan, [B][C] skips 81 St-Museum of Natural History in both directions during the Balloon Inflation for the Thanksgiving Day Parade",
+      "description_text": "Use 72 St or 86 St [B][C] stations or the nearby 79 St  [1] station on Broadway.",
+      "routes": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36604",
+      "header_text": "Subways operate on a Sunday schedule for Thanksgiving Day",
+      "description_text": "",
+      "routes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "FS",
+        "G",
+        "GS",
+        "H",
+        "J",
+        "L",
+        "M",
+        "N",
+        "Q",
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36559",
+      "header_text": "In Brooklyn, Jamaica Center-bound [J] trains at Broadway Junction board from the express track",
+      "description_text": "Please listen carefully to announcements and check the destination displayed on the train before boarding.\n\nWhat's happening?\nWe're making station improvements",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36557",
+      "header_text": "In Brooklyn, Manhattan-bound [R] skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [R] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] or [N] or Bay Ridge-bound [R]\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [R].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36556",
+      "header_text": "In Brooklyn, Manhattan-bound [N] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [N] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D]  or [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [N].\n\nSchedule reminder: [N] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36555",
+      "header_text": "In Brooklyn, Manhattan-bound [D] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [D] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] or [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [D].\n\nSchedule reminder: [D] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36553",
+      "header_text": "In Lower Manhattan and Brooklyn, [Q] runs via the [R] in both directions between Canal St and DeKalb Av",
+      "description_text": "Trains stop at City Hall, Cortlandt St, Rector St, Whitehall St-South Ferry, Court St and Jay St-MetroTech.\n\nNote: At Canal St, [Q] trains stop at the [R] platform during this time.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "Q"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36548",
+      "header_text": "No [N] between Queensboro Plaza, Queens and Times Sq-42 St, Manhattan",
+      "description_text": "[N] service runs in two sections:\n1. Between Astoria-Ditmars Blvd and Queensboro Plaza\n2. Between Coney Island-Stillwell Av and Times Sq-42 St\n\nTravel alternatives:\nFor service between Manhattan and Queens, take the [7] via transfer at Queensboro Plaza [accessibility icon] and/or Times Sq-42 St [accessibility icon].\n\nFor 57 St-7 Av and 49 St, take the [Q] via transfer at Times Sq-42 St [accessibility icon] | [7][N].\n\nFor Lexington Av/59 St and 5 Av/59 St, use the nearby 59 St [4][6] station via the [7] at Grand Central-42 St or the [N] at 14 St-Union Sq.\n\nNote: At Queensboro Plaza, board/exit all [N] trains from the Manhattan-bound platform.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36547",
+      "header_text": "[J] trains run every 10 minutes",
+      "description_text": "What's happening?\nWe're replacing tracks",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36545",
+      "header_text": "In Brooklyn, Manhattan-bound [J] skips Chauncey St, Halsey St, Gates Av and Kosciuszko St",
+      "description_text": "For service to these stations, take the [J] to Myrtle Av and transfer to a Jamaica Center-bound [J].\n\nFor service from these stations, take the [J] to Broadway Junction and transfer to a Manhattan-bound [J].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36544",
+      "header_text": "In Brooklyn, [L] runs every 16 minutes between Canarsie-Rockaway Pkwy and Broadway Junction",
+      "description_text": "[L] service runs in two sections:\n1. Between Canarsie-Rockaway Pkwy and Broadway Junction\n2. Between Broadway Junction and 8 Av, every 8 minutes\nTransfer at Broadway Junction to continue your trip.\nNote: All trains at Atlantic Av and Sutter Av board from the Manhattan-bound platform.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "L"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36543",
+      "header_text": "In Brooklyn, Manhattan-bound [B] stops at Neck Rd and Avenue U",
+      "description_text": "What's happening?\nTrack maintenance",
+      "routes": [
+        "B"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36542",
+      "header_text": "In Brooklyn, Coney Island-bound [Q] skips Parkside Av, Beverley Rd, Cortelyou Rd, Avenue H, Avenue J and Avenue M",
+      "description_text": "Trains stop at Church Av and Newkirk Plaza.\n\nFor service to these stations, take the [Q] to Church Av, Newkirk Plaza or Kings Hwy [accessibility icon] and transfer to a Manhattan-bound [Q].\n\nFor service from these stations, take the [Q] to Newkirk Plaza , Church Av [accessibility icon] or Prospect Park [accessibility icon] and transfer to a Coney Island-bound [Q].\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "Q"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36541",
+      "header_text": "In Brooklyn, no [Q] between Brighton Beach and Coney Island-Stillwell Av",
+      "description_text": "[Q] runs between 96 St and Brighton Beach, the last stop.\n\n[shuttle bus icon] Free B109 shuttle buses make stops between Brighton Beach and Coney Island.\nTransfer between trains and [shuttle bus icon] buses at Brighton Beach or Coney Island [accessibility icon] | [D][F] or [N].\nFor direct service between Coney Island and Manhattan/Downtown Brooklyn, take the [D][F] or [N].\nTransfer at Atlantic Av-Barclays Ctr [accessibility icon] | [D][N][Q] or 34 St-Herald Sq [accessibility icon] | [D][F][N][Q]\nWhen exiting Brighton Beach or Coney Island-Stillwell Av, get a GO ticket for re-entry into the subway.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "Q"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36540",
+      "header_text": "In Brooklyn, no [B] between Kings Hwy and Brighton Beach - take the [Q]",
+      "description_text": "[B] runs between Bedford Park Blvd and Kings Hwy, the last stop.\nTransfer between [B] and [Q] at Kings Hwy.\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "B"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36539",
+      "header_text": "In Brooklyn, Coney Island-bound [F] and Church Av-bound [G] skip 4 Av-9 St, 15 St-Prospect Park and Fort Hamilton Pkwy",
+      "description_text": "For service to these stations, take the [F] or [G] to 7 Av or Church Av and transfer to a Manhattan-bound [F] or Court Square-bound [G].\n\nFor service from these stations, take the [F] or [G] to 7 Av or Smith-9 Sts and transfer to a Coney Island-bound [F] or Church Av-bound [G].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36538",
+      "header_text": "In Manhattan, uptown [D] runs local from 59 St-Columbus Circle to 125 St",
+      "description_text": "What's happening?\nStructural maintenance",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36537",
+      "header_text": "In Manhattan, uptown [A] runs local from 59 St-Columbus Circle to 125 St",
+      "description_text": "Schedule reminder: Late night [A] also runs local between these stations.\n\nWhat's happening?\nStructural maintenance",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36532",
+      "header_text": "In the Bronx, Norwood-bound [D] skips 170 St, 174-175 Sts and 182-183 Sts",
+      "description_text": "At Tremont Av and Kingsbridge Rd trains board from the Manhattan-bound platform.\nFor service to these stations, take the [D] to Tremont Av or Fordham Rd and transfer to a Manhattan-bound [D].\n\nFor service from these stations, take the [D] to Tremont Av or 167 St and transfer to a Norwood-bound [D].\n\nWhat's happening?\nStructural maintenance",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36531",
+      "header_text": "In Brooklyn, Manhattan-bound [F] skips Fort Hamilton Pkwy, 15 St-Prospect Park, 4 Av-9 St, Smith-9 Sts, Carroll St and Bergen St",
+      "description_text": "For service to these stations, take the [F] to 7 Av or Jay St-MetroTech and transfer to a Coney Island-bound [F].\n\nFor service from these stations, take the [F] to 7 Av or Church Av and transfer to a Manhattan-bound [F].\n\nNote: No [G] between Hoyt-Schermerhorn Sts and Church Av during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36529",
+      "header_text": "In Brooklyn, no [G] between Hoyt-Schermerhorn Sts and Church Av",
+      "description_text": "Trains run every 20 minutes between Bedford-Nostrand Avs and Hoyt-Schermerhorn Sts\n[G] runs in two sections:\n1. Between Court Sq and Bedford-Nostrand Avs\n2. Between Bedford-Nostrand Avs and Hoyt-Schermerhorn Sts, every 20 minutes\n(All trains board/depart from the Church Av-bound platform between Bedford-Nostrand Avs and Hoyt-Schermerhorn Sts)\nTransfer at Bedford-Nostrand Avs to continue your trip.\nFor Bergen St *, Carroll St *, Smith-9 Sts *, 4 Av-9 St *, 7 Av, 15 St-Prospect Park *, Fort Hamilton Pkwy * and Church Av. Take the [F] instead.\nTransfer between [G] and [A]  at Hoyt-Schermerhorn Sts\nTransfer between [A] and [F] at Jay St-MetroTech\n*Only Coney Island-bound service during this time.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "G"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36528",
+      "header_text": "No [G] between Bedford-Nostrand Avs and Court Sq",
+      "description_text": "[G] runs between Church Av and Bedford-Nostrand Avs, the last stop.\n\n[shuttle bus icon] Free T403 shuttle buses make stops between Bedford-Nostrand Avs and Court Sq.\nTransfer between [G] and [shuttle bus icon] at Bedford-Nostrand Avs.\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "G"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36527",
+      "header_text": "In Lower Manhattan and Brooklyn, no Coney Island-bound [F] at Broadway-Lafayette St, 2 Av, Delancey St-Essex St, East Broadway and York St",
+      "description_text": "Coney Island-bound [F] runs via the [A] local from W 4 St-Wash Sq to Jay St-MetroTech.\n\nTravel alternatives:\nFor Broadway-Lafayette St, take the [D] or Jamaica-bound [F] via transfer at W 4 St-Wash Sq.\n\nFor 2 Av and East Broadway, take a Jamaica-bound [F] via transfer at W 4 St-Wash Sq or Jay St-MetroTech.\n\nFor Delancey St-Essex St, take the [J] via transfer at Fulton St.\n\nFor York St, use the nearby High St [A][C] station instead.\n\nTravel tip:\nFor 2 Av and East Broadway, use nearby Broadway-Lafayette St or Grand St [D] stations via transfer at W 4 St-Wash Sq.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36526",
+      "header_text": "In Manhattan, all uptown [F] at 42 St-Bryant Park and 47-50 Sts-Rockefeller Ctr board from the express track",
+      "description_text": "Please listen carefully to announcements and check the destination displayed on the train before boarding.\n\nWhat's happening?\nWe're making station improvements",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36524",
+      "header_text": "In Manhattan, all downtown [F] at 47-50 Sts-Rockefeller Ctr and 42 St-Bryant Park board from the express track",
+      "description_text": "Please listen carefully to announcements and check the destination displayed on the train before boarding.\n\nWhat's happening?\nWe're making station improvements",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36523",
+      "header_text": "In Brooklyn, some Coney Island-bound [F] and some Church Av-bound [G] trains will skip 4 Av/9 St, 15 St-Prospect Park, and Fort Hamilton Pkwy",
+      "description_text": "Some Coney Island-bound [F] trains and some Church Av-bound [G] trains will continue to serve these stops.\n\nListen to announcements to hear how your train will run.\n\nIf your stop is skipped, take a Manhattan-bound [F] or Court Sq-bound [G] train.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36522",
+      "header_text": "In Brooklyn, Manhattan-bound [F] skips Avenue P, Avenue N, Bay Pkwy and Avenue I",
+      "description_text": "All trains at 18 Av board from the Coney Island-bound platform.\nFor service to these stations, take the [F] to 18 Av and transfer to a Coney Island-bound train.\n\nFor service from these stations, take the [F] to Kings Hwy and transfer to a Manhattan-bound train.\n\nNote: [F] service between Church Av and Coney Island-Stillwell Av runs less frequently during this time. The last stop for some Coney Island-bound trains is Church Av. Transfer at Church Av [accessibility icon] to a Coney Island-bound [F] to continue your trip.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36520",
+      "header_text": "In the Bronx, Manhattan-bound [6] skips Buhre Av, Middletown Rd, Westchester Sq-E Tremont Av, Zerega Av and Castle Hill Av",
+      "description_text": "For service to these stations, take the [6] to Parkchester [accessibility icon] and transfer to a Pelham Bay Park-bound [6].\n\nFor service from these stations, take the [6] to Pelham Bay Park [accessibility icon] and transfer to a Manhattan-bound [6].\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36519",
+      "header_text": "In the Bronx, Manhattan-bound [4] skips 176 St, Mt Eden Av, 170 St, 167 St and 161 St-Yankee Stadium",
+      "description_text": "For service to these stations, take the [4] to 149 St-Hostos [accessibility icon] and transfer to a Woodlawn-bound [4].\n\nFor service from these stations, take the [4] to 183 St and transfer to a Manhattan-bound [4].\n\nNote: Through December 2026, Woodlawn-bound [4] skips Burnside Av.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36518",
+      "header_text": "In the Bronx, [4] runs every 16 minutes",
+      "description_text": "The last [4] stop for some Bronx-bound trains is 125 St. These trains are rerouted to the 3 Av/138 St [6] Station. Transfer at 125 St to a Woodlawn-bound [4] to continue your trip.\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36515",
+      "header_text": "In Manhattan, uptown [2] and [3] run local from Times Sq-42 St to 96 St",
+      "description_text": "What's happening?\nStructural maintenance",
+      "routes": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36514",
+      "header_text": "In Manhattan, downtown [2] and [3] stop at 86 St and 79 St",
+      "description_text": "Schedule reminder: Late night [2] also makes stops at these stations.\n\nWhat's happening?\nStructural maintenance",
+      "routes": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36513",
+      "header_text": "In the Bronx, [4] runs every 16 minutes between 167 St and Woodlawn",
+      "description_text": "The last stop for alternate trains from Manhattan is 167 St. Transfer at 167 St to a Woodlawn-bound [4] to continue your trip.\nWhat's happening?\nSignal maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36512",
+      "header_text": "In the Bronx, Manhattan-bound [4] skips 176 St, Mt Eden Av, 170 St, 167 St and 161 St-Yankee Stadium",
+      "description_text": "For service to these stations, take the [4] to 149 St-Hostos [accessibility icon] and transfer to a Woodlawn-bound [4].\n\nFor service from these stations, take the [4] to 183 St and transfer to a Manhattan-bound [4].\n\nNote: Through December 2026, Woodlawn-bound [4] skips Burnside Av.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36511",
+      "header_text": "In the Bronx, no [2] at Wakefield-241 St",
+      "description_text": "[2] runs between Flatbush Av-Brooklyn College and Nereid Av, the last stop.\n\nFor Wakefield-241 St, take the Bx39 bus via transfer at Nereid Av.\n\nIf you\u2019re making another bus connection during your trip, please ask for a GO ticket from the station agent at Nereid Av or Wakefield-241 St.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36510",
+      "header_text": "In Upper Manhattan and the Bronx, uptown [1] skips 207 St, 215 St, Marble Hill-225 St, 231 St and 238 St",
+      "description_text": "For service to these stations, take the [1] to Van Cortlandt Park-242 St and transfer to a downtown [1].\n\nFor service from 207 St and 215 St, take the [1] to Dyckman St and transfer to an uptown [1].\n\nFor service from Marble Hill-225 St, 231 St and 238 St, take the Bx9 bus.\n\nTravel tip:\nFor 207 St and 215 St, consider the nearby 207 St [A] station via transfer at 168 St.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "1"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36507",
+      "header_text": "In Queens, no [7] at Flushing-Main St",
+      "description_text": "[7] runs between 34 St-Hudson Yards and Mets-Willets Point, the last stop.\n\n[shuttle bus icon] Free T321 shuttle buses run between Mets-Willets Point and Flushing-Main St.\nTransfer between the [7] and [shuttle bus icon] at Mets-Willets Point.\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "7"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36506",
+      "header_text": "No [7] between Queensboro Plaza, Queens and 34 St-Hudson Yards, Manhattan",
+      "description_text": "[7] runs in Queens between Flushing-Main St and Queensboro Plaza, the last stop.\n\n[shuttle bus icon] Free shuttle buses run on two routes:\n1. T323 between Queensboro Plaza and Vernon Blvd-Jackson Av\n2. T260 in Manhattan between Times Sq-42 St and 34 St-Hudson Yards\n\n[S] 42 Street Shuttle operates overnight.\n\nTravel alternatives:\nFor service between Queens and Manhattan, take the [E][F] or [N].\n\nIn Queens, take [E][F][N] or [shuttle bus icon] T323 buses.\nTransfer at 74 St/Roosevelt Av [7][E][F] or Queensboro Plaza [accessibility icon] | [7][N] [shuttle bus icon]\nIn Manhattan, take the [E][F][N][S] or [shuttle bus icon] T260 buses.\nTransfer at 42 St-Port Authority/Times Sq/Bryant Park [E][F][N]\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "7"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36500",
+      "header_text": "In the Bronx, all [2] trains at 149 St-Hostos board from the downtown platform",
+      "description_text": "Please listen carefully to announcements and check the destination displayed on the train before boarding.\n\nWhat's happening?\nStructural maintenance",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36499",
+      "header_text": "In the Bronx, all [2] trains at 149 St-Hostos board from the uptown platform",
+      "description_text": "Please listen carefully to announcements and check the destination displayed on the train before boarding.\n\nWhat's happening?\nStructural maintenance",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36498",
+      "header_text": "Overnight [3] is suspended",
+      "description_text": "[2] makes [3] stops between 34 St-Penn Station and 135 St.\n\n[shuttle bus icon] Free shuttle buses make stops between 135 St and Harlem-148 St.\nTransfer between trains and [shuttle bus icon] buses at 135 St [accessibility icon].\nWhat's happening?\nStructural maintenance",
+      "routes": [
+        "3"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36497",
+      "header_text": "[S] 42 Street Shuttle service runs overnight",
+      "description_text": "What's happening?\nWe're providing additional service for customers during planned work.",
+      "routes": [
+        "GS"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36496",
+      "header_text": "No [2] between Chambers St, Manhattan and Atlantic Av-Barclays Ctr, Brooklyn",
+      "description_text": "[2] operates in two sections:\n1. Between 241 St and Chambers St and via the [1] to/from South Ferry\n2. Between Flatbush Av-Brooklyn College and Atlantic Av-Barclays Ctr\nAtlantic Av-bound trains skip Eastern Pkwy, Grand Army Plaza and Bergen St, take the [4] instead.\nTravel alternatives:\nFor service between Manhattan and Brooklyn, take the [4][N] or [Q].\n\nFor Park Place, Fulton St, Wall St, Clark St, Borough Hall, Hoyt St and Nevins St, use nearby [4] stations.\n\nTransfer between trains at:\n59 St-Columbus Circle [accessibility icon] | [1], [2] local, [A]\nTimes Sq-42 St/Port Authority [2][A][N][Q][S] (take [S] to/from Grand Central-42 St [4])\nWhitehall St-South Ferry [1][2][N]\nSouth Ferry [accessibility icon] | [1][2] and Bowling Green [accessibility icon] | [4] (out-of-system transfer is available by requesting a GO ticket from a station agent)\nAtlantic Av-Barclays Ctr [accessibility icon] | [2][4][N][Q]\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36463",
+      "header_text": "No late night [R] between Whitehall St-South Ferry and 59 St, Brooklyn",
+      "description_text": "[R] runs in Brooklyn between Bay Ridge-95 St and 59 St, the last stop.\n\nFor Whitehall St-South Ferry, Court St and Jay St-MetroTech, take the [N] * or use nearby [4] or [J] stations.\n\nFor DeKalb Av, take the [D][N] or [Q].\n\nFor Atlantic Av-Barclays Ctr and 36 St, take the [D] or [N].\n\nFor Union St, 4 Av/9 St, Prospect Av and 25 St, take a Coney Island-bound [D] or [N].\n\nFor 45 St and 53 St, take the [N] instead.\n\nTransfer between trains at 59 St [accessibility icon] | [N][R], 36 St [D][N] or Atlantic Av-Barclays Ctr [accessibility icon] | [D][N]\n\nNote: All trains board from the Manhattan-bound platform at 77 St, Bay Ridge Av and 59 St.\n\n*Only Astoria-bound [N] during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36423",
+      "header_text": "No late night [R] between Whitehall St-South Ferry and 59 St, Brooklyn",
+      "description_text": "[R] runs in Brooklyn between Bay Ridge-95 St and 59 St, the last stop.\n\nFor Whitehall St-South Ferry, Court St and Jay St-MetroTech, take the [N] * or use nearby [4] or [J] stations.\n\nFor DeKalb Av, take the [D][N] or [Q].\n\nFor Atlantic Av-Barclays Ctr, Union St, 4 Av-9 St, Prospect Av, 25 St and 36 St, take the [D] or [N].\n\nFor 45 St and 53 St, take the [N] instead.\n\nNote: All trains board from the Manhattan-bound platform at 77 St, Bay Ridge Av and 59 St.\n\n*Only Astoria-bound [N] during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36422",
+      "header_text": "In Lower Manhattan and Brooklyn, Coney Island-bound [N] local runs via the [Q] from Canal St to DeKalb Av",
+      "description_text": "In Manhattan, use nearby [4] or [J] stations for City Hall, Cortlandt St, Rector St and Whitehall St-South Ferry.\n\nIn Brooklyn, use nearby Borough Hall [2][4] for Court St and Jay St-MetroTech.\n\nTransfer at:\n14 St-Union Sq [N][4]\nCanal St [N] [J] ([4] after 1 AM)\nAtlantic Av-Barclays Ctr [accessibility icon] | [N][4]\nTravel tip:\nFor service to Court St and Jay St-MetroTech, take the [N] to DeKalb Av [accessibility icon] and transfer to a Manhattan-bound [N].\n\nNote: At Canal St, downtown [N] stops at the [Q] platform during this time.\n\nWhat's happening?\nWe're making communications improvements \n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36419",
+      "header_text": "In Manhattan, uptown [A] local skips Spring St, 23 St, and 50 St",
+      "description_text": "For service to Spring St, take the [A] to W 4 St-Wash Sq and transfer to a downtown [A] local.\n\nFor service from Spring St, take the [A] to Canal St and transfer to an uptown [A].\n\nFor service to 23 St, take the [A] to 34 St-Penn Station and transfer to a downtown [A] local or [E].\n\nFor service from 23 St, take the [A] or [E] to 14 St and transfer to an uptown [A].\n\nFor service to 50 St, take the [A] to 59 St-Columbus Circle and transfer to a downtown [A].\n\nFor service from 50 St, take the [A] or [E] to 42 St-Port Authority Bus Terminal and transfer to an uptown [A].\n\nSchedule reminder: [A] skips these stations days and evenings.\n\nNotes: No [E] service between W 4 St-Wash Sq and World Trade Center during this time.\nManhattan-bound [E] runs between Jamaica Center-Parsons/Archer and W 4 St-Wash Sq, then via the [F] to/from 2 Av, the last stop.\nJamaica Center-bound [E] runs via the Roosevelt Island [F] from W 4 St-Wash Sq, Manhattan to 21 St-Queensbridge during this time.\n\nWhat's happening?\nWe're making electrical improvements",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36418",
+      "header_text": "In Manhattan, uptown [C] skips Spring St, 23 St and 50 St",
+      "description_text": "For service to Spring St, take the [C] to W 4 St-Wash Sq and transfer to a downtown [C].\n\nFor service from Spring St, take the [C] to Canal St and transfer to an uptown [C].\n\nFor service to 23 St take the [C] to 34 St-Penn Station and transfer to a downtown [C] or [E].\n\nFor service from 23 St take the [C] or [E] to 14 St and transfer to an uptown [C].\n\nFor service to 50 St, take the [C] to 59 St-Columbus Circle and transfer to a downtown [C].\n\nFor service from 50 St, take the [C] or [E] to 42 St-Port Authority Bus Terminal and transfer to an uptown [C].\n\nSchedule reminder: [C] does not operate overnight.\n\nNotes: No [E] service between W 4 St-Wash Sq and World Trade Center during this time.\nManhattan-bound [E] runs between Jamaica Center-Parsons/Archer and W 4 St-Wash Sq, then via the [F] to/from 2 Av, the last stop.\nJamaica Center-bound [E] runs via the Roosevelt Island [F] from W 4 St-Wash Sq, Manhattan to 21 St-Queensbridge during this time.\n\nWhat's happening?\nWe're making electrical improvements",
+      "routes": [
+        "C"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36417",
+      "header_text": "In Manhattan, no [E] between W 4 St-Wash Sq and World Trade Center",
+      "description_text": "Manhattan-bound [E] runs between Jamaica Center-Parsons/Archer and W 4 St-Wash Sq, then via the [F] to/from 2 Av, the last stop.\n\nFor Spring St (downtown service only), Canal St and World Trade Center/Chambers St, take the [A] or [C] instead.\nTransfer between trains at W 4 St-Wash Sq [accessibility icon].\nNote: Jamaica Center-bound [E] runs via the Roosevelt Island [F] from 2 Av, Manhattan to 21 St-Queensbridge, then resumes normal service.\n\nWhat's happening?\nWe're making electrical improvements",
+      "routes": [
+        "E"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36416",
+      "header_text": "Jamaica Center-bound [E] runs via the Roosevelt Island [F] from W 4 St-Wash Sq, Manhattan to 21 St-Queensbridge",
+      "description_text": "[shuttle bus icon] Free Q96 shuttle buses run overnight only between Court Sq-23 St and 21 St-Queensbridge, stopping at Queens Plaza.\n\nTravel alternatives:\nFor 14 St, 23 St, 34 St-Penn Station, 42 St-Port Authority and 50 St, take the [A] or use nearby [F] stations along 6 Av.\n\nFor 7 Av, take the [D] instead.\n\nFor 5 Av/53 St, use nearby [D] 47-50 Sts station.\n\nFor Lexington Av/53 St, use the nearby Lexington Av/59 St [N]  station.\n\nFor Court Sq-23 St, take the [7].\n\nFor Queens Plaza, take the [R] (days/evenings) or a Manhattan-bound [E], use the nearby Queensboro Plaza [accessibility icon] | [7][N] station or take [shuttle bus icon] free shuttle buses (between 9:30 PM and 5 AM only).\n\nTransfer stations:\nW 4 St-Wash Sq [accessibility icon] | [A][C][E][D][F]\n34 St-Herald Sq [accessibility icon] | Jamaica-bound [E], [D][F][N][R]\n42 St-Port Authority/Times Sq/Bryant Park\n[7][A][C][E][D][F][N][R]\n47-50 Sts-Rockefeller Ctr [accessibility icon] | [D], Jamaica-bound [E], [F]\nCourt Sq-23 St [accessibility icon] | [7][G], Manhattan-bound [E] and [shuttle bus icon]\n21 St-Queensbridge [accessibility icon] | Jamaica-bound [E], [F] and [shuttle bus icon]\nQueens Plaza [accessibility icon] | [R], Manhattan-bound [E] and [shuttle bus icon]\nSteinway St [E][F][R]\nJackson Hts-Roosevelt Av/74 St-Broadway [accessibility icon] | [7][E][F][R]\nNote: No [E] between W 4 St-Wash Sq and World Trade Center during this time.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "E"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36415",
+      "header_text": "In the Bronx, Pelham Bay Park-bound [6] skips Brook Av, Cypress Av, E 143 St, E 149 St and Longwood Av",
+      "description_text": "All trains at 3 Av/138 St board from the Manhattan-bound platform\nFor service to these stations, take the [6] to Hunts Point Av [accessibility icon] and transfer to a Manhattan-bound [6].\n\nFor service from these stations, take the [6] to 3 Av-138 St and transfer to a Pelham Bay Park-bound [6].\n\nWhat's happening?\nWe're making station improvements\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36414",
+      "header_text": "In the Bronx, Manhattan-bound [6] runs express from Parkchester to 3 Av-138 St",
+      "description_text": "Trains stop at Hunts Point Av and board from the Pelham Bay Park-bound platform.\n\nFor service to St Lawrence Av, Morrison Av-Soundview, Elder Av and Whitlock Av, take the [6] to Hunts Point Av and transfer to a Pelham Bay Park-bound [6].\n\nFor service to Longwood Av, E 149 St, E 143 St-St Mary's St, Cypress Av and Brook Av, take the [6] to 3 Av-138 St and transfer to a Pelham Bay Park-bound [6].\n\nFor service from these stations, take the [6] to Hunts Point Av [accessibility icon] or Parkchester and transfer to a Manhattan-bound [6].\n\nNote: All trains board from the Pelham Bay Park-bound platform at Parkchester and 3 Av/138 St.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36412",
+      "header_text": "In the Bronx, Pelham Bay Park-bound express [6X] runs local from 3 Av-138 St to Parkchester",
+      "description_text": "What's happening?\nTrack maintenance",
+      "routes": [
+        "6",
+        "6X"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36411",
+      "header_text": "In the Bronx, Manhattan-bound express [6X] runs local from Parkchester to 3 Av-138 St",
+      "description_text": "What's happening?\nTrack maintenance",
+      "routes": [
+        "6",
+        "6X"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36410",
+      "header_text": "In the Bronx, Manhattan-bound [6] skips Buhre Av, Middletown Rd, Westchester Sq-E Tremont Av, Zerega Av and Castle Hill Av",
+      "description_text": "For service to these stations, take the [6] to Parkchester [accessibility icon] and transfer to a Pelham Bay Park-bound [6].\n\nFor service from these stations, take the [6] to Pelham Bay Park [accessibility icon] and transfer to a Manhattan-bound [6].\n\nNotes: [6] runs every 8 minutes in the Bronx. The last stop for some Bronx-bound trains is 3 Av-138 St. Transfer at 3 Av-138 St to a Pelham Bay Park-bound [6] to continue your trip.\n\n[accessibility icon] If you're on a train terminating at 3 Av-138 St, an accessible transfer is available at 125 St [accessibility icon] to the next Pelham Bay Park-bound [6].\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36408",
+      "header_text": "In Manhattan, downtown [1] and [2] local skip 66 St-Lincoln Center, 59 St-Columbus Circle and 50 St",
+      "description_text": "For service to these stations, take the [1] or [2] to Times Sq-42 St [accessibility icon] and transfer to an uptown [1] or [2] local.\n\nFor service from these stations, take the [1] or [2] to 72 St [accessibility icon] and transfer to a downtown [1] or [2].\n\nNote: All downtown trains at Times Sq-42 St board from the express track during this time.\n\nWhat's happening?\nWe're making accessibility improvements",
+      "routes": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36406",
+      "header_text": "In the Bronx, Woodlawn-bound [4] skips 161 St, 167 St, 170 St, Mt Eden Av and 176 St",
+      "description_text": "Trains will stop at Burnside Av and board from the Manhattan-bound platform. \nFor service to these stations, take the [4] to Burnside Av and transfer to a Manhattan-bound train.\n\nFor service from these stations, take the [4] to 149 St-Hostos [accessibility icon] and transfer to a Woodlawn-bound train.\n\nTravel tip:\nFor service from 176 St, take the Bx32 bus and transfer to the [4] at Burnside Av.\n\nNote: Through December 2026, Woodlawn-bound [4] skips Burnside Av, except Dec 8 - 11, Tue to Fri, 9:45 AM to 3:30 PM.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36402",
+      "header_text": "In the Bronx, Manhattan-bound [2] skips Jackson Av",
+      "description_text": "All trains at 3 Av/149 St board from the uptown platform.\nFor service to this station, take the [2] to 3 Av/149 St and transfer to an uptown [2].\n\nFor service from this station, take the [2] to Intervale Av and transfer to a Manhattan-bound [2].\n\nTravel tip:\nBx4 bus service is available on Westchester Av at Jackson Av after 5:50 AM; transfer to the [2] at 3 Av/149 St.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36401",
+      "header_text": "In Queens, Manhattan-bound [7] skips 111 St, 103 St, 90 St and 82 St",
+      "description_text": "All trains at Junction Blvd board from the Flushing-bound platform.\nFor service to these stations, take the [7] to Junction Blvd or 74 St-Broadway and transfer to a Flushing-bound [7].\n\nFor service from these stations, take the [7] to Junction Blvd or Mets-Willets Point and transfer to a Manhattan-bound [7].\n\nNote: Manhattan-bound [7] trains at Mets-Willets Point board from the express track during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "7"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36400",
+      "header_text": "In the Bronx, [2] runs every 16 minutes between Gun Hill Rd and Wakefield-241 St",
+      "description_text": "The last stop for alternate trains from Manhattan is Gun Hill Rd.\nTransfer at Gun Hill Rd [accessibility icon] to a Wakefield-bound [2] to continue your trip.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36399",
+      "header_text": "In the Bronx, no [1] at Van Cortlandt Park-242 St",
+      "description_text": "[1] runs between South Ferry and 238 St, the last stop.\n\nTake the Bx9 bus instead. Transfer at 238 St. \n\nIf you\u2019re making another bus connection during your trip, please ask for a GO ticket from the station agent at 238 St or Van Cortlandt Park-242 St.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "1"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36397",
+      "header_text": "In Upper Manhattan, no [C] between 145 St and 168 St",
+      "description_text": "[C] runs between Euclid Av and 145 St, the last stop.\n[A] stops at 163 St-Amsterdam Av and 155 St in both directions.\nTransfer between [A] and [C] at 145 St or 125 St [accessibility icon]\nNote: At 145 St [C] trains stop at the lower level [D] platform.\n\nSchedule reminder: [C] does not run overnight.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "C"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36396",
+      "header_text": "In Upper Manhattan, uptown [C] skips 135 St - Take the [A] instead",
+      "description_text": "Transfer between trains at 125 St.\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "C"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36395",
+      "header_text": "In Upper Manhattan, uptown [A] stops at 135 St",
+      "description_text": "What's happening?\nWe're replacing tracks",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36394",
+      "header_text": "In Upper Manhattan, [A] stops in both directions at 155 St and 163 St-Amsterdam Av",
+      "description_text": "Schedule reminder: Late night [A] stops at these stations.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36393",
+      "header_text": "In Upper Manhattan, no [A] between 168 St and 207 St",
+      "description_text": "[A] runs between Queens and 168 St, the last stop.\n\n[1] serves nearby stations between 168 St-Washington Hts and 207 St.\n\n[shuttle bus icon] Free T221 (Broadway) shuttle buses make stops between 168 St and Inwood-207 St.\n[shuttle bus icon] Free T220 (Fort Washington Av) shuttle buses make stops between 168 St and 190 St.\nTransfer at 168 St [accessibility icon] (A) | [1][A][shuttle bus icon]\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36392",
+      "header_text": "In Brooklyn, no [G] between Hoyt-Schermerhorn Sts and Church Av\nTrains run every 20 minutes between Bedford-Nostrand Avs and Hoyt-Schermerhorn Sts",
+      "description_text": "[G] runs in two sections:\n1. Between Court Sq and Bedford-Nostrand Avs\n2. Between Bedford-Nostrand Avs and Hoyt-Schermerhorn Sts, every 20 minutes\nTransfer at Bedford-Nostrand Avs to continue your trip.\nFor Bergen St *, Carroll St *, Smith-9 Sts *, 4 Av-9 St *, 7 Av, 15 St-Prospect Park *, Fort Hamilton Pkwy * and Church Av. Take the [F] instead.\nTransfer between [G] and [A] [C] trains at Hoyt-Schermerhorn Sts\nTransfer between [A][C] and [F] trains at Jay St-MetroTech\n*Manhattan-bound [F] service only.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "G"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36391",
+      "header_text": "In Brooklyn, Coney Island-bound [F] skips Bergen St, Carroll St, Smith-9 Sts, 4 Av-9 St, 15 St-Prospect Park and Fort Hamilton Pkwy",
+      "description_text": "For service to these stations, take the [F] to 7 Av or Church Av and transfer to a Manhattan-bound train.\n\nFor service from these stations, take a Manhattan-bound train to 7 Av or Jay St-MetroTech and transfer to a Coney Island-bound [F].\n\nNote: No [G] between Hoyt-Schermerhorn Sts and Church Av during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36389",
+      "header_text": "In Queens, Manhattan-bound [F] skips Sutphin Blvd, Briarwood and 75 Av",
+      "description_text": "For service to these stations, take the [F] to Kew Gardens-Union Tpke or Forest Hills-71 Av and transfer to a Jamaica-bound [F].\n\nFor service from these stations, take the [F] to Kew Gardens-Union Tpke or Parsons Blvd and transfer to a Manhattan-bound [F].\n\nNote: Manhattan-bound [F] trains at Forest Hills-71 Av board from the express track during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36388",
+      "header_text": "In Queens, Manhattan-bound [E] skips Briarwood and 75 Av",
+      "description_text": "For service to these stations, take the [E] to Kew Gardens-Union Tpke or Forest Hills-71 Av and transfer to a Jamaica Center-bound [E] or Jamaica-bound [F].\n\nFor service from Briarwood, take the [E] to Jamaica-Van Wyck, and transfer to a Manhattan-bound [E].\n\nFor service from 75 Av, take the [E] or [F] to Kew Gardens-Union Tpke and transfer to a Manhattan-bound [E].\n\nNote: Manhattan-bound [E] trains at Forest Hills-71 Av board from the express track during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "E"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36386",
+      "header_text": "In Upper Manhattan, [A] runs every 30 minutes between Inwood-207 St and 168 St",
+      "description_text": "[A] service runs in two sections:\n1. Between Inwood-207 St and 168 St\n2. Between 168 St and Ozone Park-Lefferts Blvd/Far Rockaway-Mott Av\nTransfer at 168 St [accessibility icon] to continue your trip.\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36385",
+      "header_text": "In Queens, Jamaica Center-bound [E] stops at 75 Av and Briarwood",
+      "description_text": "Note: Service runs as scheduled at these stations all other times.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "E"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36384",
+      "header_text": "In Queens, Jamaica-bound [F] skips 75 Av, Briarwood and Sutphin Blvd",
+      "description_text": "For service to these stations, take the [F] to Kew Gardens-Union Tpke or Parsons Blvd and transfer to a Manhattan-bound [F].\n\nFor service from these stations, take the [F] to Kew Gardens-Union Tpke or Forest Hills-71 Av and transfer to a Jamaica-bound [F].\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36383",
+      "header_text": "In Queens, Manhattan-bound [E] stops at Briarwood and 75 Av",
+      "description_text": "Note: Service runs as scheduled at these stations all other times.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "E"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36381",
+      "header_text": "In Queens, Manhattan-bound [F] skips Sutphin Blvd, Briarwood and 75 Av",
+      "description_text": "For service to these stations, take the [F] to Kew Gardens-Union Tpke or Forest Hills-71 Av and transfer to a Jamaica-bound [F].\n\nFor service from these stations, take the [F] to Kew Gardens-Union Tpke or Parsons Blvd and transfer to a Manhattan-bound [F].\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36378",
+      "header_text": "No late night [R] between Whitehall St-South Ferry and 59 St, Brooklyn",
+      "description_text": "[R] runs in Brooklyn between Bay Ridge-95 St and 59 St, the last stop.\n\nFor Whitehall St-South Ferry, Court St and Jay St-MetroTech, take the [N] * or use nearby [4] or [J] stations.\n\nFor DeKalb Av, take the [D][N] or [Q].\n\nFor Atlantic Av-Barclays Ctr and 36 St, take the [D] or [N].\n\nFor Union St, 4 Av-9 St, Prospect Av and 25 St, take a Coney Island-bound [D] or [N].\n\nFor 45 St and 53 St, take the [N] instead.\nTransfer between trains at 59 St [accessibility icon] | [N][R], 36 St [D][N] or Atlantic Av-Barclays Ctr [accessibility icon] | [4][D][N]\nNote: All trains board from the Manhattan-bound platform at 77 St, Bay Ridge Av and 59 St.\n\n*Only Coney Island-bound [N] during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36377",
+      "header_text": "In Brooklyn, Manhattan-bound [N] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [N] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D]  or [N]. \n\nFor service from these stations, take the [D] or [N] to 36 St and transfer to a Manhattan-bound [N].\n\nSchedule reminder: [N] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36376",
+      "header_text": "In Brooklyn, Manhattan-bound [D] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [D] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] or [N]. \n\nFor service from these stations, take the [D] or [N] to 36 St and transfer to a Manhattan-bound [D].\n\nSchedule reminder: [D] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36375",
+      "header_text": "[J] trains run every 10 minutes",
+      "description_text": "What's happening?\nWe're replacing tracks",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36374",
+      "header_text": "In Brooklyn, Manhattan-bound [J] skips Chauncey St, Halsey St, Gates Av and Kosciuszko St",
+      "description_text": "For service to these stations, take the [J] to Myrtle Av and transfer to a Jamaica Center-bound [J].\n\nFor service from these stations, take the [J] to Broadway Junction and transfer to a Manhattan-bound [J].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36373",
+      "header_text": "In Brooklyn, [L] runs every 16 minutes between Canarsie-Rockaway Pkwy and Broadway Junction",
+      "description_text": "[L] service runs in two sections:\n1. Between Canarsie-Rockaway Pkwy and Broadway Junction\n2. Between Broadway Junction and 8 Av, every 8 minutes\nTransfer at Broadway Junction to continue your trip.\nNote: All trains at Atlantic Av and Sutter Av board from the Manhattan-bound platform.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "L"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36372",
+      "header_text": "In Brooklyn, no [L] between Myrtle-Wyckoff Avs and Atlantic Av",
+      "description_text": "[L] service operates in two sections:\n1. Between 8 Av and Myrtle-Wyckoff Avs, every 8 minutes\n2. Between Atlantic Av and Canarsie-Rockaway Pkwy, every 10 minutes\n\n[shuttle bus icon] Free B111 shuttle buses make stops between Myrtle-Wyckoff Avs and Atlantic Av.\nTransfer between [L] and [shuttle bus icon] buses at Myrtle-Wyckoff Avs [accessibility icon] and/or Atlantic Av.\nFor service between Brooklyn and Manhattan, consider the [A][C] or [J].\nTransfer between trains and [shuttle bus icon] shuttle buses at Broadway Junction.\nWhen exiting at Atlantic Av, Broadway Junction or Myrtle-Wyckoff Avs, get a GO ticket for re-entry into the subway.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "L"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36371",
+      "header_text": "In Manhattan, no [L] between 14 St-Union Sq and 8 Av",
+      "description_text": "[L] runs between Canarsie-Rockaway Pkwy and 14 St-Union Sq, the last stop.\n\nM14 and free L92 [shuttle bus icon] shuttle buses make [L] stops between 14 St-Union Sq and 8 Av.\nTransfer between [L] and M14/L92 [shuttle bus icon] buses at 14 St-Union Sq [accessibility icon].\nWhen exiting at 8 Av, 6 Av or 14 St-Union Sq, get a GO ticket for re-entry into the subway.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "L"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36370",
+      "header_text": "In Brooklyn, Manhattan-bound [R] skips 53 St, 45 St, 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to 53 St and 45 St, take the [R] to 36 St and transfer to a Bay Ridge-bound [R] or local Coney Island-bound [N].\n\nFor service from these stations, take the [N] or [R] to 59 St and transfer to a Manhattan-bound [R].\n\nFor service to 25 St, Prospect Av, 4 Av-9 St and Union St, take the [R] to Atlantic Av-Barclays Ctr and transfer to a Bay Ridge-bound [R] or local Coney Island-bound [D][N].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [R].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36369",
+      "header_text": "In Brooklyn, Manhattan-bound [N] local skips 53 St, 45 St, 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to 53 St and 45 St, take the [N] to 36 St and transfer to a Coney Island-bound [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [N] or [R] to 59 St and transfer to a Manhattan-bound [N].\n\nFor service to 25 St, Prospect Av, 4 Av-9 St and Union St, take the [N] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [N].\n\nSchedule reminder: [N] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36368",
+      "header_text": "In Brooklyn, Manhattan-bound [D] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [D] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] or [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [D].\n\nSchedule reminder: [D] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36367",
+      "header_text": "In Brooklyn, no [N] at Coney Island-Stillwell Av",
+      "description_text": "[N] runs between Astoria-Ditmars Blvd and 86 St, the last stop.\n\n[shuttle bus icon] Free shuttle buses run between 86 St and Coney Island-Stillwell Av.\n\nFor service between Manhattan and Coney Island-Stillwell Av, take the [D][F] or [Q] instead.\n\nTransfer stations:\n34 St-Herald Sq [accessibility icon] | [D][F][N][Q]\nAtlantic Av-Barclays Ctr [accessibility icon] | [D][N][Q]\n62 St/New Utrecht Av [accessibility icon] | [D][N]\nWhen exiting at 86 St or Coney Island-Stillwell Av, get a GO ticket to re-enter the subway.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] ADA Note: 86 St is not accessible. For accessible travel, transfer to a Coney Island-bound train at one of the above accessible stations.",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36366",
+      "header_text": "In Brooklyn, no [D] at Coney Island-Stillwell Av",
+      "description_text": "[D] runs between Norwood-205 St and Bay 50 St, the last stop.\n\n[shuttle bus icon] Free D99 shuttle buses run between Bay 50 St and Coney Island-Stillwell Av.\n\nTravel alternatives:\nTake the [F][N][Q] instead via transfer at:\n34 St-Herald Sq [accessibility icon] | [D][F][N][Q]\nAtlantic Av-Barclays Ctr [accessibility icon] | [D][N][Q]\n62 St/New Utrecht Av [accessibility icon] | [D][N]\nOr, transfer between [D] and [shuttle bus icon] buses at Bay 50 St.\n\nWhen exiting at Bay 50 St or Coney Island-Stillwell Av, get a GO ticket for re-entry into the subway.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36322",
+      "header_text": "In Upper Manhattan, no [A] between 168 St and 207 St",
+      "description_text": "[A] runs between Queens and 168 St, the last stop.\n\n[1] serves nearby stations between 168 St-Washington Hts and 207 St.\n\n[shuttle bus icon] Free T221 (Broadway) shuttle buses make stops between 168 St and Inwood-207 St.\n[shuttle bus icon] Free T220 (Fort Washington Av) shuttle buses make stops between 168 St and 190 St.\nTransfer at 168 St [accessibility icon] (A) | [1][A][shuttle bus icon]\nNotes: [A] runs local in both directions between 168 St and Canal St all weekend.\n[C] service is suspended during this time. [F] trains are rerouted in both directions via [C] between Jay St-MetroTech and Euclid Av.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36304",
+      "header_text": "In Queens, Flushing-bound [7] skips 52 St, 69 St, 74 St-Broadway, 82 St, 90 St, 103 St and 111 St",
+      "description_text": "All trains at Woodside-61 St and Junction Blvd board from the Manhattan-bound platform.\nAll Manhattan-bound trains at Mets-Willets Point board from the express track.\nFor service to these stations, take the [7] to Woodside-61 St, Junction Blvd [accessibility icon] or Mets-Willets Point and transfer to a Manhattan-bound [7].\n\nFor service from these stations, take the [7] to Junction Blvd, Woodside-61 St [accessibility icon] or 46 St-Bliss St and transfer to a Flushing-bound [7].\n\nNotes: [7] service operates every 8 minutes, days and evenings.\nThere are temporary platforms in place on the Flushing-bound side at 33 St-Rawson St, 40 St-Lowery St and 46 St-Bliss St.\nFlushing-bound [7] skips 52 St and 69 St through Spring 2027.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "7"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36277",
+      "header_text": "In Manhattan, uptown local [4] service begins early from Grand Central-42 St to 125 St",
+      "description_text": "Schedule reminder: Late night [4] also runs local between these stations.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36276",
+      "header_text": "[6] service operates in two sections:\n1. Between Brooklyn Bridge-City Hall and 125 St \n2. Between 125 St and Pelham Bay Park",
+      "description_text": "Transfer at 125 St [accessibility icon] to continue your trip.\nNote: Trains in Manhattan operate to/from 149 St-Hostos [4] Station, skipping 138 St-Grand Concourse uptown.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36275",
+      "header_text": "In Manhattan, downtown [4] local and [6] run express from Grand Central-42 St to Brooklyn Bridge-City Hall",
+      "description_text": "Trains stop at 14 St-Union Sq.\n\nFor service to 33 St, 28 St, 23 St, Astor Pl, Bleecker St, Spring St and Canal St, take the [4] or [6] to 14 St-Union Sq or Brooklyn Bridge-City Hall [accessibility icon] and transfer to an uptown [4] local or [6].\n\nFor service from these stations, take the [4] or [6] to 14 St-Union Sq or Grand Central-42 St [accessibility icon] and transfer to a downtown [4] or [6].\n\nTravel tip:\nFrom Canal St, take the [J] to Chambers St/Brooklyn Bridge-City Hall.\n\nWhat's happening?\nSignal maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4",
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36270",
+      "header_text": "[2][3] runs every 12 minutes",
+      "description_text": "[2][3] service operates on a modified schedule because [1][2] and [3] trains are sharing a track in Manhattan.\n\nWhat's happening?\nWe're making structural improvements",
+      "routes": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36269",
+      "header_text": "[1] runs every 8 minutes",
+      "description_text": "[1] service operates on a modified schedule because [1][2] and [3] trains are sharing a track in Manhattan.\n\nWhat's happening?\nWe're making structural improvements",
+      "routes": [
+        "1"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36268",
+      "header_text": "In Manhattan, downtown [1] and [2] local skip 86 St and 79 St",
+      "description_text": "For service to these stations, take the [1] or [2] to 72 St and transfer to an uptown [1] or [2] local.\n\nFor service from these stations, take the [1] or [2] to 96 St and transfer to a downtown [1] or [2].\n\nSchedule reminder: [2] skips these stations days and evenings.\n\nWhat's happening?\nWe're making structural improvements",
+      "routes": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36267",
+      "header_text": "In Manhattan, uptown [4] local and [6] skip 51 St, 68 St, 77 St, 96 St, 103 St, 110 St and 116 St",
+      "description_text": "Trains stop at 59 St and 86 St.\n\nFor service to these stations, take the [4] to 59 St or 125 St [accessibility icon] and transfer to a downtown [4] local or [6].\n\nFor service from these stations, take the [4] or [6] to 59 St or Grand Central-42 St [accessibility icon] and transfer to an uptown [4].\n\nTravel tip:\nTransfer between uptown and downtown trains with fare-capped OMNY at 86 St.\n\nSchedule reminder: [4] skips these stations days and evenings.\n\nWhat's happening?\nWe're making structural improvements\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4",
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36266",
+      "header_text": "[5] service ends early between Bowling Green, Manhattan and E 180 St, Bronx",
+      "description_text": "[5] trains run between Eastchester-Dyre Av and E 180 St.\n\n[2] trains make [5] stops between E 180 St and 149 St-Hostos.\n[4] trains make [5] stops between 149 St-Hostos and Bowling Green.\nTransfer between trains at E 180 St [accessibility icon] | [2][5] and/or 149 St-Hostos [accessibility icon] | [2][4].\nApproximate final departures:\nThe last Manhattan-bound [5] departs E 180 St at 8:25 PM and 3 Av-149 St at 8:35 PM.\nThe last Bronx-bound [5] departs Bowling Green at 9:20 PM and Grand Central-42 St at 9:35 PM.\n\nWhat's happening?\nWe're making structural improvements",
+      "routes": [
+        "5"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36261",
+      "header_text": "In the Bronx, Pelham Bay Park-bound [6] runs express Hunts Point Av to Pelham Bay Park",
+      "description_text": "Trains stop at Parkchester and board from the Manhattan-bound platform.\n\nFor service to Whitlock Av, Elder Av, Morrison Av-Soundview and St. Lawrence Av, take the [6] to Parkchester and transfer to a Manhattan-bound [6].\n\nFor service to Castle Hill Av, Zerega Av, Westchester Sq-E Tremont Av, Middletown Rd and Buhre Av, take the [6] to Pelham Bay Park [accessibility icon] and transfer to a Manhattan-bound [6].\n\nFor service from these stations, take the [6] to Parkchester or Hunts Point Av and transfer to a Pelham Bay Park-bound train.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36257",
+      "header_text": "In Manhattan, no [A] between Inwood-207 St and 59 St-Columbus Circle",
+      "description_text": "[A] runs local between Queens and 59 St-Columbus Circle, the last stop.\n\n[shuttle bus icon] Free shuttle buses run between 168 St and 110 St, connecting with the [1] at Cathedral Pkwy (110 St).\n\nAdditional M4 bus service will run along Fort Washington Ave between 190 St and 168 St.\n\nTravel alternatives:\nFor stations between 207 St and 145 St, use nearby [1] stops, the M4 and/or free shuttle buses.\n\nFor stations between 145 St and Cathedral Pkwy-110 St, use nearby [1] stations on Broadway, [2][3] stations on Lenox Av or [shuttle bus icon] free shuttle buses.\n\nFor [A] stations along Central Park West, use nearby [1][2][3] stations.\n\nKey transfer stations:\n168 St [1], M4 and [shuttle bus icon]\nCathedral Pkwy (110 St) [1] [shuttle bus icon]\n59 St-Columbus Circle [accessibility icon] | [A] [1] and [2] local\nTimes Sq-42 St/Port Authority [A][1][2][3]\nNote: No [D] service between 161 St-Yankee Stadium and 59 St-Columbus Circle during this time.\n\nWhat's happening?\nFastrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36256",
+      "header_text": "[C] service ends early",
+      "description_text": "[A] trains make local stops between 59 St-Columbus Circle and Euclid Av.\n\n[shuttle bus icon] Free shuttle buses run between 168 St and 110 St, connecting with the [1] at Cathedral Pkwy (110 St).\n\nTravel alternatives:\nFor [C] stations along Central Park West, use nearby [1][2][3] stops.\n\nFor stations between Cathedral Pkwy (110 St) and 145 St, use nearby [1] stations on Broadway, [2][3] stations on Lenox Av or [shuttle bus icon] free shuttle buses.\n\nFor stations between 145 St and 168 St, use nearby [1] stops, the M4 and/or [shuttle bus icon] free shuttle buses.\n\nKey transfer stations:\nTimes Sq-42 St/Port Authority [A][1][2][3]\n59 St-Columbus Circle [accessibility icon] | [A][D][1] and [2] local\nCathedral Pkwy (110 St) [1] [shuttle bus icon]\n168 St [1], M4 and [shuttle bus icon]\n\nNote: No [A] between 59 St-Columbus Circle and Inwood-207 St, Nov 30 - Dec 4, Mon to Fri, 9:30 PM to 5:00 AM.\n\nSchedule reminder: [C] trains do not operate overnight.\n\nWhat's happening?\nFastrack maintenance",
+      "routes": [
+        "C"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36255",
+      "header_text": "[B] service ends early",
+      "description_text": "Take the [A][D] and/or [Q] trains.\nTransfer at 59 St-Columbus Circle [accessibility icon] | [A][D], 34 St-Herald Sq [accessibility icon] | [D][Q]  and/or Atlantic Av-Barclays Ctr [accessibility icon] | [D][Q]\n\nNotes: No [A] between 59 St-Columbus Circle and Inwood-207 St, Nov 30 - Dec 4, Mon to Fri, 9:30 PM to 5:00 AM\nNo [D] service between 59 St-Columbus Circle and 161 St-Yankee Stadium, Nov 30 - Dec 4, Mon to Fri, 9:30 PM to 5:00 AM\n\nTransfer stations:\n59 St-Columbus Circle [accessibility icon] | [A][D]\n34 St-Herald Sq [accessibility icon] | [D][Q]\nW 4 St-Wash Sq [accessibility icon] | [A][D]\nAtlantic Av-Barclays Ctr [accessibility icon] | [D][Q]\nSchedule reminder: [B] trains do not run overnight.\n\nWhat's happening?\nFastrack maintenance",
+      "routes": [
+        "B"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36254",
+      "header_text": "[S] 42 Street Shuttle service runs overnight",
+      "description_text": "What's happening?\nWe're providing additional service for customers during planned work.",
+      "routes": [
+        "GS"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36253",
+      "header_text": "No [D] between 161 St-Yankee Stadium, Bronx and 59 St-Columbus Circle, Manhattan",
+      "description_text": "[D] runs in two sections:\n1. Norwood-205 St and 161 St-Yankee Stadium\n2. Coney Island-Stillwell Av and 59 St-Columbus Circle\n\nFree shuttle buses provide service along two routes:\n1. Between 168 St and 110 St, connecting with the [1] at Cathedral Pkwy (110 St).\n2. Between 161 St-Yankee Stadium and 155 St.\n\nTravel Alternatives:\nFor service between Manhattan and the Bronx, take the [4].\n\nFor 155 St, 145 St and 125 St, use nearby [1] stations on Broadway, [2][3] stations on Lenox Av, or [shuttle bus icon] free shuttle buses.\n\nKey transfer points:\n161 St-Yankee Stadium [D][4] [shuttle bus icon]\n149 St-Hostos [accessibility icon] | [2][4]\nCathedral Pkwy (110 St) [1] [shuttle bus icon]\nLexington Av/59 St [4][N]\n59 St-Columbus Circle [accessibility icon] | [1], [2] local, [A][D]\nTimes Sq-42 St/Port Authority [1][2][A][E][N][Q]\n34 St-Herald Sq [accessibility icon] | [D][F][N][Q]\nW 4 St-Wash Sq [accessibility icon] | [A][E][D]\nNote: No [A] between Inwood-207 St and 59 St-Columbus Circle during this time.\n\nWhat's happening?\nFastrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36252",
+      "header_text": "In the Bronx, all [2] trains at 3 Av-149 St board from the Manhattan-bound platform",
+      "description_text": "What's happening?\nTrack maintenance",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36251",
+      "header_text": "In the Bronx, Westchester Sq-bound express [6X] runs local from 3 Av-138 St to Parkchester",
+      "description_text": "What's happening?\nSignal maintenance",
+      "routes": [
+        "6",
+        "6X"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36250",
+      "header_text": "In the Bronx, Manhattan-bound express [6X] runs local from Parkchester to 3 Av-138 St",
+      "description_text": "What's happening?\nSignal maintenance",
+      "routes": [
+        "6",
+        "6X"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36249",
+      "header_text": "In the Bronx, no [6] between Westchester Sq and Pelham Bay Park\nThe last stop for some Bronx-bound trains is 3 Av-138 St",
+      "description_text": "[6] runs between Brooklyn Bridge-City Hall and Westchester Sq, the last stop.\n\n[shuttle bus icon] Free Bx91 shuttle buses make stops between Westchester Sq and Pelham Bay Park.\nTransfer between [6] and [shuttle bus icon] at Westchester Sq [accessibility icon]\nNotes: [6] runs every 8 minutes in the Bronx. The last stop for some Bronx-bound trains is 3 Av-138 St. Transfer at 3 Av-138 St to a Pelham Bay Park-bound [6] to continue your trip.\n\n[accessibility icon] If you're on a train terminating at 3 Av-138 St, an accessible transfer is available at 125 St [accessibility icon] to the next Pelham Bay Park-bound [6].\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36248",
+      "header_text": "In the Bronx, Woodlawn-bound [4] skips 170 St, Mt Eden Av and 176 St\nAll trains board from the Manhattan-bound platform at Burnside Av",
+      "description_text": "For service to these stations, take the [4] to Burnside Av and transfer to a Manhattan-bound train.\n\nFor service from these stations, take the [4] to 167 St and transfer to a Woodlawn-bound train.\n\nTravel tip:\nFor service from 176 St, take the Bx32 bus days and evenings and transfer to the [4] at Burnside Av.\n\nNote: Through December 2026, Woodlawn-bound [4] skips Burnside Av, except Dec 1 - 4, Tue to Fri, 9:45 AM to 3:00 PM.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36247",
+      "header_text": "In Lower Manhattan, all [4] trains at Bowling Green board from the Brooklyn-bound platform",
+      "description_text": "Please listen carefully to announcements and check the destination displayed on the train before boarding.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36246",
+      "header_text": "In Lower Manhattan, all [4] trains at Bowling Green board from the uptown platform",
+      "description_text": "Please listen carefully to announcements and check the destination displayed on the train before boarding.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36245",
+      "header_text": "In Manhattan, downtown local [4] service begins early from Grand Central-42 St to Brooklyn Bridge-City Hall",
+      "description_text": "Schedule reminder: Late night [4] also runs local between these stations.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36214",
+      "header_text": "In the Bronx, no [4] service between 161 St-Yankee Stadium and Woodlawn",
+      "description_text": "[4] runs between Brooklyn and 161 St-Yankee Stadium, the last stop.\n\n[shuttle bus icon] Free shuttle buses run between Bedford Park Blvd [D] and Woodlawn, stopping at Mosholu Pkwy and Bedford Park Blvd-Lehman College.\n\nTravel alternatives:\nFor service between 161 St-Yankee Stadium and Bedford Park Blvd-Lehman College, use nearby [D] stations along Grand Concourse instead.\n\nFor Mosholu Pkwy and Woodlawn, take a [shuttle bus icon] shuttle bus.\n\nTransfer stations:\n161 St-Yankee Stadium [4][D]\nBedford Park Blvd [accessibility icon] | [D] [shuttle bus icon]\nWhat's happening?\nWe're making accessibility improvements\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36213",
+      "header_text": "In the Bronx, uptown [2][5] skips Jackson Av, Prospect Av, Intervale Av, Simpson St, Freeman St, 174 St and West Farms Sq-E Tremont Av",
+      "description_text": "All trains at E 180 St board from the downtown platform.\nFor service to these stations, take the [2] or [5] to E 180 St [accessibility icon] and transfer to a Manhattan-bound [2] or [5].\n\nFor service from these stations, take the [2] or [5] to 149 St-Hostos [accessibility icon] and transfer to an uptown [2] or [5].\n\nTravel tip:\nFor service to Jackson Av, Prospect Av, Intervale Av and Simpson St, transfer to the Bx4 bus at 3 Av-149 St [accessibility icon].\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36211",
+      "header_text": "In Brooklyn, [G] replaces [F] in both directions between Bergen St and Coney Island-Stillwell Av",
+      "description_text": "[G] trains run between Court Sq and Coney Island-Stillwell Av.\n\nWhat's happening?\n[G] provides alternate service in Brooklyn during planned work on the [F] line.",
+      "routes": [
+        "G"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36210",
+      "header_text": "In Brooklyn, [F] trains are rerouted in both directions via [C] between Jay St-MetroTech and Euclid Av, the last stop",
+      "description_text": "[G] trains replace [F] service between Bergen St and Coney Island-Stillwell Av, all weekend.\n\nTravel Alternatives:\nTransfer between [F] and [G] trains at Hoyt-Schermerhorn Sts.\nFor direct service between Manhattan/Downtown Brooklyn and Coney Island, take the [D][N] or [Q] instead.\n\nTransfer stations:\nLexington Av/63 St [accessibility icon] | [F][Q]\n47-50 Sts-Rockefeller Ctr [accessibility icon] | [D][F]\n42 St-Port Authority/Times Sq/Bryant Pk [A][E][D][F][N][Q]\n34 St-Herald Sq [accessibility icon] | [D][F][N][Q]\nW 4 St-Wash Sq [accessibility icon] | [A][D][F]\nJay St-MetroTech [accessibility icon] | [A][F], [N] (late nights), [R]\nHoyt-Schermerhorn Sts [F][G]\n\nWhat's happening?\nWe're making electrical improvements\n\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36208",
+      "header_text": "[C] is suspended - take [A][F]",
+      "description_text": "[A] runs local in both directions between 168 St and Canal St all weekend.\nIn Brooklyn, the [F] is running via the [C] local in both directions between Jay St-MetroTech and Euclid Av.\n\nTransfer stations:\n42 St-Port Authority/Times Sq/Bryant Pk [A][E][D][F][N][Q]\n34 St-Herald Sq [accessibility icon] | [D][F][N][Q]\nW 4 St-Wash Sq [accessibility icon] | [A][D][F]\nJay St-MetroTech [accessibility icon] | [A][F], [N] (late nights), [R]\n\nSchedule reminder: [C] trains do not run overnight.\n\nWhat's happening?\nWe're making electrical improvements\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "C"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36207",
+      "header_text": "In Manhattan, [A] runs local in both directions between 168 St and Canal St",
+      "description_text": "Schedule reminder: Late night [A] also runs local between these stations.\n\nNote: [C] service is suspended during this time.\n\nWhat's happening?\nWe're making electrical improvements",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36204",
+      "header_text": "In Queens, Jamaica-bound [E][F] local skips 36 St, Steinway St, 46 St, Northern Blvd and 65 St",
+      "description_text": "For service to these stations, take a train to Jackson Hts-Roosevelt Av [accessibility icon] and transfer to a Manhattan-bound [E][F] local.\n\nFor service from these stations, take the [E] to Queens Plaza [accessibility icon], or the [F] to 21 St-Queensbridge [accessibility icon] and transfer to a Jamaica-bound train.\n\nNote: Jamaica-bound trains at Jackson Heights-Roosevelt Av board from the express track during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "E",
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36203",
+      "header_text": "In Queens, Manhattan-bound [E][F] local skips 65 St, Northern Blvd, 46 St, Steinway St and 36 St",
+      "description_text": "For service to these stations, take the [E] to Queens Plaza [accessibility icon] or the [F] to 21 St-Queensbridge [accessibility icon] and transfer to a Jamaica-bound local train.\n\nFor service from these stations, take a train to Jackson Heights-Roosevelt Av [accessibility icon] and transfer to a Manhattan-bound [E][F].\n\nNote: Manhattan-bound [E] trains at Queens Plaza board from the express track during this time.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "E",
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36201",
+      "header_text": "In Queens, Jamaica-bound [E][F] local skips Elmhurst Av, Grand Av-Newtown, Woodhaven Blvd, 63 Dr-Rego Park and 67 Av",
+      "description_text": "For service to these stations, take a train to Forest Hills-71 Av and transfer to a Manhattan-bound [E][F].\n\nFor service from these stations, take the [E] or [F] to Jackson Hts-Roosevelt Av and transfer to a Jamaica-bound train.\n\nNote: Jamaica-bound trains at Forest Hills-71 Av board from the express track during this time.\n\nWhat's happening?\nWe're making accessibility improvements",
+      "routes": [
+        "E",
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36196",
+      "header_text": "In Queens, Manhattan-bound [F] skips Sutphin Blvd and Briarwood",
+      "description_text": "For service to Sutphin Blvd, take the [F] to Kew Gardens-Union Tpke and transfer to a Jamaica-bound [F].\n\nFor service to Briarwood, take the [F] to Kew Gardens-Union Tpke and transfer to a Jamaica Center-bound [E] or Jamaica-bound [F].\n\nFor service from these stations, take the [F] to Parsons Blvd and transfer to a Manhattan-bound [F].\n\nWhat's happening?\nWe're making station improvements",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36195",
+      "header_text": "In Queens, Manhattan-bound [E] skips Briarwood",
+      "description_text": "For service to this station, take the [E] to Kew Gardens-Union Tpke and transfer to a Jamaica Center-bound [E] or Jamaica-bound [F].\n\nFor service from this station, take the [E] to Jamaica-Van Wyck and transfer to a Manhattan-bound [E].\n\nWhat's happening?\nWe're making station improvements",
+      "routes": [
+        "E"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36192",
+      "header_text": "In Brooklyn, no [L] between Broadway Junction and Livonia Av",
+      "description_text": "[L] service operates in two sections and every 8 minutes:\n1. Between 8 Av and Broadway Junction\n2. Between Livonia Av and Canarsie-Rockaway Pkwy\n\n[shuttle bus icon] Free shuttle buses make stops between Broadway Junction and Livonia Av.\nTransfer between [L] and [shuttle bus icon] buses at Broadway Junction and/or Livonia Av [accessibility icon].\nWhen exiting at Broadway Junction or Livonia Av, get a GO ticket for re-entry into the subway.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "L"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36189",
+      "header_text": "In Brooklyn, Manhattan-bound [N] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [N] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D]  or [N].\n\nFor service from these stations, take the [D] or [N] to 36 St and transfer to a Manhattan-bound [N].\n\nSchedule reminder: [N] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36188",
+      "header_text": "In Brooklyn, Manhattan-bound [D] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [D] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] or [N]. \n\nFor service from these stations, take the [D] or [N] to 36 St and transfer to a Manhattan-bound [D].\n\nSchedule reminder: [D] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36185",
+      "header_text": "In Brooklyn, Manhattan-bound [D] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [D] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] or [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [D].\n\nSchedule reminder: [D] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36184",
+      "header_text": "No [L] between Broadway Junction and Canarsie-Rockaway Pkwy",
+      "description_text": "[L] runs between 8 Av and Broadway Junction approximately every 8 minutes days/evenings and every 12 minutes overnight.\n\n[shuttle bus icon] Free T426 shuttle buses run along two routes:\nLocal, making all [L] station stops, and nonstop between Broadway Junction and Canarsie-Rockaway Pkwy.\nTransfer between trains and [shuttle bus icon] buses at Broadway Junction.\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "L"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36181",
+      "header_text": "In Brooklyn, Jamaica Center-bound [J] skips Kosciuszko St, Gates Av, Halsey St and Chauncey St",
+      "description_text": "All trains at Broadway Junction board from the Manhattan-bound platform.\nFor service to these stations, take the [J] to Broadway Junction and transfer to a Manhattan-bound [J].\n\nFor service from these stations, take the [J] to Myrtle Av and transfer to a Jamaica Center-bound [J].\n\nTravel tip:\nConsider taking the Q24 bus along Broadway.\n\nWhat's happening?\nWe're making station improvements",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36176",
+      "header_text": "[J] trains run every 10 minutes",
+      "description_text": "What's happening?\nWe're replacing tracks",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36175",
+      "header_text": "In Brooklyn, Manhattan-bound [J] skips Chauncey St, Halsey St, Gates Av and Kosciuszko St",
+      "description_text": "For service to these stations, take the [J] to Myrtle Av and transfer to a Jamaica Center-bound [J].\n\nFor service from these stations, take the [J] to Broadway Junction and transfer to a Manhattan-bound [J].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36174",
+      "header_text": "In Brooklyn, Coney Island-bound [Q] skips Parkside Av, Beverley Rd, Cortelyou Rd, Avenue H, Avenue J and Avenue M",
+      "description_text": "Trains stop at Church Av and Newkirk Plaza.\n\nFor service to these stations, take the [Q] to Church Av, Newkirk Plaza or Kings Hwy [accessibility icon] and transfer to a Manhattan-bound [Q].\n\nFor service from these stations, take the [Q] to Newkirk Plaza , Church Av [accessibility icon] or Prospect Park [accessibility icon] and transfer to a Coney Island-bound [Q].\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "Q"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36171",
+      "header_text": "In Brooklyn, Manhattan-bound [F] skips Avenue P, Avenue N, Bay Pkwy and Avenue I",
+      "description_text": "All trains at 18 Av board from the Coney Island-bound platform.\nFor service to these stations, take the [F] to 18 Av and transfer to a Coney Island-bound train.\n\nFor service from these stations, take the [F] to Kings Hwy and transfer to a Manhattan-bound train.\n\nNote: [F] service between Church Av and Coney Island-Stillwell Av runs less frequently during this time. The last stop for some Coney Island-bound trains is Church Av. Transfer at Church Av [accessibility icon] to a Coney Island-bound [F] to continue your trip.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36169",
+      "header_text": "In Brooklyn, some Coney Island-bound [F] and some Church Av-bound [G] trains will skip 4 Av/9 St, 15 St-Prospect Park, and Fort Hamilton Pkwy",
+      "description_text": "Some Coney Island-bound [F] trains and some Church Av-bound [G] trains will continue to serve these stops.\n\nListen to announcements to hear how your train will run.\n\nIf your stop is skipped, take a Manhattan-bound [F] or Court Sq-bound [G] train.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36012",
+      "header_text": "In Manhattan, downtown [4][5][6] skip 86 St",
+      "description_text": "Travel alternatives:\nFor service to this station, take the [4][5] or [6] to 59 St and transfer to an uptown [4][5] or [6].\n\nFor service from this station, take the [4][5] or [6] to 125 St and transfer to a downtown train.\n\nTravel tip: Consider the M101, M102 or M103 bus making stops along Lexington Ave, or use 86 St [Q] Station on 2 Av.\n\nSchedule reminder: Overnight [5] service operates only in the Bronx between Dyre Av and E 180 St.\n\nNote: Downtown [4] local and [6] skip 116 St, 110 St, 103 St, 96 St, 77 St, 68 St and 51 St during this time.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36008",
+      "header_text": "[5] runs every 20 minutes",
+      "description_text": "[5] service operates on a modified schedule because [4][5] and [6] trains are sharing a track in Manhattan.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "5"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36005",
+      "header_text": "In Brooklyn and Lower Manhattan, 96 St-bound [Q] runs via the [R] from DeKalb Av to Canal St",
+      "description_text": "Trains stop at Jay St-MetroTech, Court St, Whitehall St-South Ferry, Rector St, Cortlandt St and City Hall.\n\nNote: At Canal St, uptown [Q] stops at the [R] platform during this time.\n\nWhat's happening?\nWe're making accessibility improvements",
+      "routes": [
+        "Q"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36004",
+      "header_text": "In Brooklyn, Manhattan-bound [D] local runs express from 36 St to Atlantic Av-Barclays Ctr and skips DeKalb Av",
+      "description_text": "For service to 25 St, Prospect Av, 4 Av-9 St and Union St, take the [D] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] or [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [D].\n\nFor DeKalb Av, take the [N][Q] or [R]. Transfer at Atlantic Av-Barclays Ctr [accessibility icon].\n\nSchedule reminder: [D] skips these stations days and evenings.\n\nWhat's happening?\nWe're making accessibility improvements/replacing tracks",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:36002",
+      "header_text": "In Brooklyn, Jamaica Center-bound [J] skips Kosciuszko St, Gates Av, Halsey St and Chauncey St",
+      "description_text": "For service to these stations, take the [J] to Broadway Junction and transfer to a Manhattan-bound [J].\n\nFor service from these stations, take the [J] to Myrtle Av and transfer to a Jamaica Center-bound [J].\nJamaica Center-bound trains at Broadway Junction board from the express track during this tme.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35999",
+      "header_text": "[M] is suspended - Take the [J] and free shuttle buses instead",
+      "description_text": "[shuttle bus icon] Free M90 shuttle buses make stops between Middle Village-Metropolitan Av and Myrtle Av (Broadway).\n\n[J] provides service between Myrtle Av (Broadway) and Delancey St-Essex St.\n\nFor direct service to/from Manhattan, take the [L] via transfer at Myrtle-Wyckoff Avs [accessibility icon].\nTransfer between trains and [shuttle bus icon] buses at Myrtle-Wyckoff Avs [accessibility icon] or Myrtle Av (Broadway).\nWhen exiting Myrtle-Wyckoff Avs or Myrtle Av (Broadway), get a GO ticket for re-entry into the subway.\n\nWhat's happening?\nStructural maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "M"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35986",
+      "header_text": "In the Bronx, Woodlawn-bound [4] skips 170 St, Mt Eden Av, 176 St, 183 St, Fordham Rd, Kingsbridge Rd and Bedford Park Blvd-Lehman College",
+      "description_text": "All trains board from the downtown platform at Burnside Av.\nFor service to these stations, take the [4] to Burnside Av or Mosholu Pkwy [accessibility icon] and transfer to a Manhattan-bound [4].\n\nFor service from these stations, take the [4] to Burnside Av or 167 St and transfer to a Woodlawn-bound [4].\n\nNote: Through December 2026, Woodlawn-bound [4] skips Burnside Av, except Nov 27 - 30, Fri 9:45 PM to Mon 5:00 AM.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35982",
+      "header_text": "No [5] between E 180 St, Bronx and Bowling Green, Manhattan",
+      "description_text": "[5] service runs between Eastchester-Dyre Av and E 180 St.\n\nFor service between E 180 St and 149 St-Hostos, take the [2].\nFor service between 149 St-Hostos and Bowling Green, take the [4].\nTransfer between trains at E 180 St [accessibility icon] | [2][5] and/or 149 St-Hostos [accessibility icon] | [2][4].\nNote: Bronx-bound [5] service from Bowling Green begins at approximately 11 AM.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "5"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35981",
+      "header_text": "[2] runs approximately every 15 minutes",
+      "description_text": "[2] operates on a modified schedule because trains are running on a single track at 3 Av-149 St.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35979",
+      "header_text": "In the Bronx, Manhattan-bound [2] skips Jackson Av\nAll trains at 3 Av/149 St board from the uptown platform",
+      "description_text": "For service to this station, take the [2] to 3 Av/149 St and transfer to an uptown [2].\n\nFor service from this station, take the [2] to Intervale Av and transfer to a Manhattan-bound [2].\n\nTravel tip:\nBx4 bus service is available on Westchester Av at Jackson Av after 5:50 AM; transfer to the [2] at 3 Av/149 St.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35977",
+      "header_text": "In the Bronx, Manhattan-bound [4] skips 176 St, Mt Eden Av, 170 St, 167 St and 161 St-Yankee Stadium",
+      "description_text": "For service to these stations, take the [4] to 149 St-Hostos [accessibility icon] and transfer to a Woodlawn-bound [4].\n\nFor service from these stations, take the [4] to 183 St and transfer to a Manhattan-bound [4].\n\nNote: Through December 2026, Woodlawn-bound [4] skips Burnside Av. \n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35976",
+      "header_text": "In Manhattan, downtown [4] local and [6] skip 116 St, 110 St, 103 St, 96 St, 77 St, 68 St and 51 St",
+      "description_text": "Trains stop at 86 St.\n\nFor service to these stations, take the [4] or [6] to 59 St or Grand Central-42 St [accessibility icon] and transfer to an uptown [4] local or [6].\n\nFor service from these stations, take the [4] or [6] to 59 St or 125 St [accessibility icon] and transfer to an downtown [4] or [6].\n\nTravel tip:\nTransfer between uptown and downtown trains with fare-capped OMNY at 86 St.\n\nWhat's happening?\nTrack maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4",
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35974",
+      "header_text": "[Q] runs every 10 minutes",
+      "description_text": "Note: 96 St-bound [Q] shares a track with the [R] from DeKalb Av to Canal St.\nWhat's happening?\nWe're making accessibility improvements",
+      "routes": [
+        "Q"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35972",
+      "header_text": "In Brooklyn, Manhattan-bound [R] skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [R] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] or [N] or Bay Ridge-bound [R]\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [R].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35971",
+      "header_text": "In Brooklyn, Manhattan-bound [N] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [N] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D]  or [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [N].\n\nSchedule reminder: [N] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35970",
+      "header_text": "In Brooklyn, Manhattan-bound [D] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to these stations, take the [D] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] or [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [D].\n\nSchedule reminder: [D] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35969",
+      "header_text": "In Brooklyn, Coney Island-bound [F] and Church Av-bound [G] skip 4 Av-9 St, 15 St-Prospect Park and Fort Hamilton Pkwy",
+      "description_text": "For service to these stations, take the [F] or [G] to 7 Av or Church Av and transfer to a Manhattan-bound [F] or Court Square-bound [G].\n\nFor service from these stations, take the [F] or [G] to 7 Av or Smith-9 Sts and transfer to a Coney Island-bound [F] or Church Av-bound [G].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35966",
+      "header_text": "In Brooklyn, Manhattan-bound [F] runs express from Kings Hwy to Jay St-MetroTech",
+      "description_text": "Trains stop at 18 Av, Church Av and 7 Av.\n\nFor service to Avenue P, Avenue N, Bay Pkwy, Avenue I, Ditmas Av, Fort Hamilton Pkwy, 15 St-Prospect Park, 4 Av-9 St, Smith-9 Sts, Carroll St and Bergen St, take the [F] to 18 Av, Church Av, 7 Av or Jay St-MetroTech and transfer to a Coney Island-bound [F].\n\nFor service from these stations, take the [F] to 7 Av, Church Av, 18 Av or Kings Hwy and transfer to a Manhattan-bound [F].\n\nNote: No [G] service between Hoyt-Schermerhorn Sts and Church Av during this time.\n\nWhat's happening?\nWe're making electrical improvements",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35965",
+      "header_text": "In Brooklyn, no [G] between Hoyt-Schermerhorn Sts and Church Av",
+      "description_text": "Trains run every 20 minutes between Bedford-Nostrand Avs and Hoyt-Schermerhorn Sts\n[G] runs in two sections:\n1. Between Court Sq and Bedford-Nostrand Avs\n2. Between Bedford-Nostrand Avs and Hoyt-Schermerhorn Sts, every 20 minutes\n(All trains board/depart from the Church Av-bound platform between Bedford-Nostrand Avs and Hoyt-Schermerhorn Sts)\nTransfer at Bedford-Nostrand Avs to continue your trip.\nFor Bergen St *, Carroll St *, Smith-9 Sts *, 4 Av-9 St *, 7 Av, 15 St-Prospect Park *, Fort Hamilton Pkwy * and Church Av. Take the [F] instead.\nTransfer between [G] and [A] [C] at Hoyt-Schermerhorn Sts\nTransfer between [A][C] and [F] at Jay St-MetroTech\n*Only Coney Island-bound service during this time.\n\nWhat's happening?\nWe're making electrical improvements\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "G"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35963",
+      "header_text": "In Brooklyn, Manhattan-bound [Q] skips Avenue M, Avenue J, Avenue H, Cortelyou Rd, Beverley Rd and Parkside Av",
+      "description_text": "Trains stop at Newkirk Plaza, Church Av and Prospect Park.\n\nFor service to these stations, take the [Q] to Newkirk Plaza, Church Av [accessibility icon] or Prospect Park [accessibility icon] and transfer to a Coney Island-bound [Q].\n\nFor service from these stations, take the [Q] to Church Av, Newkirk Plaza or Kings Hwy [accessibility icon] and transfer to a Manhattan-bound [Q].\n\nWhat's happening?\nWe're replacing tracks \n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "Q"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35962",
+      "header_text": "No [N] between Queensboro Plaza, Queens and Times Sq-42 St, Manhattan",
+      "description_text": "[N] service runs in two sections:\n1. Between Astoria-Ditmars Blvd and Queensboro Plaza\n2. Between Coney Island-Stillwell Av and Times Sq-42 St\n\nTravel alternatives:\nFor service between Manhattan and Queens, take the [7] via transfer at Queensboro Plaza [accessibility icon] and/or Times Sq-42 St [accessibility icon].\n\nFor 57 St-7 Av and 49 St, take the [Q] via transfer at Times Sq-42 St [accessibility icon] | [7][N].\n\nFor Lexington Av/59 St and 5 Av/59 St, use the nearby 59 St [4][6] station via the [7] at Grand Central-42 St or the [N] at 14 St-Union Sq.\n\nNote: At Queensboro Plaza, board/exit all [N] trains from the Manhattan-bound platform.\n\nWhat's happening?\nTrack maintenance \n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35961",
+      "header_text": "[J] trains run every 10 minutes",
+      "description_text": "What's happening?\nWe're replacing tracks",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35960",
+      "header_text": "In Brooklyn, Manhattan-bound [J] skips Chauncey St, Halsey St, Gates Av and Kosciuszko St",
+      "description_text": "For service to these stations, take the [J] to Myrtle Av and transfer to a Jamaica Center-bound [J].\n\nFor service from these stations, take the [J] to Broadway Junction and transfer to a Manhattan-bound [J].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "J"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35959",
+      "header_text": "In the Bronx, no [4] service between 161 St-Yankee Stadium and Woodlawn",
+      "description_text": "[4] runs between Crown Heights-Utica Av and 161 St-Yankee Stadium, the last stop.\n\n[shuttle bus icon] Free shuttle buses run between Bedford Park Blvd [D] and Woodlawn, stopping at Mosholu Pkwy and Bedford Park Blvd-Lehman College.\n\nTravel alternatives:\nFor service between 161 St-Yankee Stadium and Bedford Park Blvd-Lehman College, use nearby [D] stations along Grand Concourse instead.\n\nFor Mosholu Pkwy and Woodlawn, take a [shuttle bus icon] shuttle bus.\n\nTransfer stations:\n161 St-Yankee Stadium [accessibility icon] (4) | [4][D]\nBedford Park Blvd [accessibility icon] | [D] [shuttle bus icon]\nWhat's happening?\nSignal maintenance\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35957",
+      "header_text": "In the Bronx, Manhattan-bound [2][5] runs express from E 180 St to 3 Av-149 St\nAll trains at E 180 St board from the uptown platform",
+      "description_text": "For service to West Farms Sq-E Tremont Av, 174 St, Freeman St, Simpson St, Intervale Av, Prospect Av and Jackson Av, take the [2] or [5] to 149 St-Hostos [accessibility icon] and transfer to a Wakefield-bound [2] or Dyre Av-bound [5].\n\nFor service from these stations, take the [2] or [5] to E 180 St [accessibility icon] and transfer to a Manhattan-bound [2] or [5].\n\nTravel tip:\nFrom Simpson St, Intervale Av, Prospect Av and Jackson Av, take the Bx4 bus instead. Transfer to the [2] or [5] at 3 Av-149 St [accessibility icon].\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35956",
+      "header_text": "In Upper Manhattan, [A] runs every 30 minutes between Inwood-207 St and 168 St",
+      "description_text": "[A] service runs in two sections:\n1. Between Inwood-207 St and 168 St\n2. Between 168 St and Ozone Park-Lefferts Blvd/Far Rockaway-Mott Av\nTransfer at 168 St [accessibility icon] to continue your trip.\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35955",
+      "header_text": "In the Bronx, no [D] at Norwood-205 St",
+      "description_text": "[D] runs between Coney Island-Stillwell Av and Bedford Park Blvd, the last stop.\n\n[shuttle bus icon] Free shuttle buses run between Bedford Park Blvd and Norwood-205 St.\nTransfer between [D] and [shuttle bus icon] at Bedford Park Blvd.\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35954",
+      "header_text": "In Queens, Jamaica Center-bound [E] stops at 75 Av and Briarwood",
+      "description_text": "Note: Service runs as scheduled at these stations all other times.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "E"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35953",
+      "header_text": "In Queens, Jamaica-bound [F] skips 75 Av, Briarwood and Sutphin Blvd",
+      "description_text": "For service to these stations, take the [F] to Kew Gardens-Union Tpke or Parsons Blvd and transfer to a Manhattan-bound [F].\n\nFor service from these stations, take the [F] to Kew Gardens-Union Tpke or Forest Hills-71 Av and transfer to a Jamaica-bound [F].\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35952",
+      "header_text": "In the Bronx, no overnight [5] between Dyre Av and E 180 St",
+      "description_text": "[shuttle bus icon] Free T113 shuttle buses make stops between Dyre Av and E 180 St.\nTransfer between [2] and [shuttle bus icon] at E 180 St [accessibility icon].\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "5"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35951",
+      "header_text": "In the Bronx, all [2] trains at E 180 St board from the downtown platform",
+      "description_text": "Please listen carefully to announcements and check the destination displayed on the train before boarding.\n\nWhat's happening?\nSignal maintenance",
+      "routes": [
+        "2"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35806",
+      "header_text": "In Upper Manhattan, [A] stops in both directions at 155 St and 163 St-Amsterdam Av",
+      "description_text": "Schedule reminder: Late night [A] stops at these stations.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35805",
+      "header_text": "In Upper Manhattan, uptown [A] stops at 135 St",
+      "description_text": "What's happening?\nWe're replacing tracks",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35804",
+      "header_text": "In Upper Manhattan, uptown [C] skips 135 St - Take the [A] instead",
+      "description_text": "Transfer between trains at 125 St.\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "C"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35803",
+      "header_text": "In Upper Manhattan, no [C] between 145 St and 168 St",
+      "description_text": "[C] runs between Euclid Av and 145 St, the last stop.\n[A] stops at 163 St-Amsterdam Av and 155 St in both directions.\nTransfer between [A] and [C] at 145 St or 125 St [accessibility icon]\nNote: At 145 St [C] trains stop at the lower level [D] platform.\n\nSchedule reminder: [C] does not run overnight.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "C"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35802",
+      "header_text": "In Upper Manhattan, no [A] between 168 St and 207 St",
+      "description_text": "[A] runs between Queens and 168 St, the last stop.\n\n[1] serves nearby stations between 168 St-Washington Hts and 207 St.\n\n[shuttle bus icon] Free T221 (Broadway) shuttle buses make stops between 168 St and Inwood-207 St.\n[shuttle bus icon] Free T220 (Fort Washington Av) shuttle buses make stops between 168 St and 190 St.\nTransfer at 168 St [accessibility icon] (A) | [1][A][shuttle bus icon]\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35775",
+      "header_text": "In Southeast Queens, [H] Rockaway Park Shuttle is replaced by free shuttle buses",
+      "description_text": "[shuttle bus icon] Free T351 shuttle buses make stops between Beach 67 St [A] and Rockaway Park-Beach 116 St.\n\nFor Broad Channel, take the [A].\nTransfer between [A] and [shuttle bus icon] buses at Beach 67 St [accessibility icon].\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "H"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35772",
+      "header_text": "In Brooklyn, Coney Island-bound [D] skips Fort Hamilton Pkwy, 50 St and 55 St",
+      "description_text": "At 9 Av and 62 St trains board from the Manhattan-bound platform.\nFor service to these stations, take the [D] to 62 St and transfer to a Manhattan-bound [D].\n\nFor service from these stations, take the [D] to 9 Av and transfer to a Coney Island-bound [D].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "D"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35770",
+      "header_text": "In Brooklyn, Manhattan-bound [R] skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to 25 St, Prospect Av, 4 Av-9 St and Union St, take the [R] to Atlantic Av-Barclays Ctr and transfer to a Bay Ridge-bound [R] or local Coney Island-bound [D][N].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [R].\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "R"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35769",
+      "header_text": "In Brooklyn, Manhattan-bound [N] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
+      "description_text": "For service to 25 St, Prospect Av, 4 Av-9 St and Union St, take the [N] to Atlantic Av-Barclays Ctr and transfer to a local Coney Island-bound [D] [N] or Bay Ridge-bound [R].\n\nFor service from these stations, take the [D][N] or [R] to 36 St and transfer to a Manhattan-bound [N].\n\nSchedule reminder: [N] skips these stations days and evenings.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "N"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35386",
+      "header_text": "In Manhattan, downtown [4] local and [6] skip 116 St, 110 St, 103 St, 96 St, 77 St, 68 St and 51 St",
+      "description_text": "For service to these stations, take the [4] or [6] to 59 St or Grand Central-42 St [accessibility icon] and transfer to an uptown [4] local or [6].\n\nFor service from these stations, take the [4] or [6] to 59 St or 125 St [accessibility icon] and transfer to a downtown [4] or [6].\n\nTravel tip: Consider the M101, M102 or M103 bus making stops along Lexington Ave.\n\nSchedule reminder: [4] does not serve these local stations days and evenings.\n\nNote: Downtown [4][5][6] skip 86 St during this time.\n\nWhat's happening?\nWe're replacing tracks\n\n[accessibility icon] This service change affects one or more ADA accessible stations and these travel alternatives may not be fully accessible. Please contact 511 to plan your trip.",
+      "routes": [
+        "4",
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35366",
+      "header_text": "[6] runs every 8 minutes",
+      "description_text": "[6] runs on a modified schedule while [4][5] and [6] trains share a track in Manhattan.\n\nWhat's happening?\nWe're replacing tracks",
+      "routes": [
+        "6"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35318",
+      "header_text": "In Upper Manhattan, downtown [1] skips 125 St, 116 St-Columbia University, Cathedral Pkwy (110 St) and 103 St",
+      "description_text": "For service to these stations, take the [1] to 96 St and transfer to an uptown [1].\n\nFor service from these stations, take the [1] to 168 St-Washington Hts and transfer to a downtown [1].\n\nTravel tip:\nTransfer between uptown and downtown trains with fare-capped OMNY at 137 St-City College.\n\nNote: Downtown [1] skips 125 St - all times - through 1st Quarter 2027.\n\nWhat's happening?\nWe're making station improvements",
+      "routes": [
+        "1"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35124",
+      "header_text": "Downtown [1] skips 125 St",
+      "description_text": "Use nearby 137 St-City College or 116 St-Columbia University stations.\n\nAdditional travel alternatives:\nFor service to this station, take the [1] 116 St-Columbia University and transfer to an uptown train.\n\nFor service from this station, take an uptown [1] 168 St-Washington Hts and transfer to a downtown train.\n\nTravel tips:\nTransfer between uptown and downtown trains with fare-capped OMNY at 137 St-City College, or take the M4/M104 to 116 St* for [1].\nConsider the M125 to the 125 St [A][C] [B][D] Station.\n\n*(except when trains run express to 96 St)\n\nNote: Downtown [1] skips 125 St, 116 St-Columbia University, Cathedral Pkwy (110 St) and 103 St, Nov 27 - Dec 21, Fri 11:45 PM to Mon 5:00 AM (Weekends).\n\nWhat's happening?\nWe're making station improvements",
+      "routes": [
+        "1"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:35011",
+      "header_text": "[SIR] New Dorp Station - St George-bound - east end entrance is closed until further notice",
+      "description_text": "Note: The New Dorp Lane staircase and elevator can be used as an alternative. \n\nWhat's Happening?\nStation house repairs",
+      "routes": [
+        "SI"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:34913",
+      "header_text": "Fallen leaves may slow [SIR] service",
+      "description_text": "When crushed by train wheels, fallen leaves leave a slippery residue on the rails. To ensure a safe operation, trains may run at a reduced speed or run slower than usual while entering or leaving stations, resulting in a longer ride; please allow additional travel time.",
+      "routes": [
+        "SI"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:33366",
+      "header_text": "Enter 5 Av/53 St [E][F] Station at 5 Av only - Madison Av side of station is exit only",
+      "description_text": "What's happening?\nWe're replacing escalators",
+      "routes": [
+        "E",
+        "F"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:31871",
+      "header_text": "In Queens, all Manhattan-bound [7][7X] local/express trains stop at 74 St-Broadway",
+      "description_text": "Flushing-bound [7X] express trains skip 74 St-Broadway.\nFlushing-bound [7] local trains will continue to stop at 74 St-Broadway.\n\nFor service to 74 St-Broadway and/or transfer to Jackson Hts-Roosevelt Av [E][F][M][R], transfer at Woodside-61 St to a Flushing-bound [7] local.\n\nAdditional travel alternatives:\nFor service to this station, take the [7X] to Junction Blvd and transfer to a Manhattan-bound [7][7X].\n\nWhat's happening?\nWe're making structural improvements",
+      "routes": [
+        "7",
+        "7X"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:31498",
+      "header_text": "In Queens, Flushing-bound [7] skips 52 St and 69 St\nAll trains at Woodside-61 St board from the Manhattan-bound platform",
+      "description_text": "Use nearby 46 St-Bliss St, Woodside-61 St or 74 St-Broadway stations.\n\nAdditional travel alternatives:\nFor service to these stations, take the [7] to Woodside-61 St or 74 St-Broadway and transfer to a Manhattan-bound [7].\n\nFor service from these stations, take the [7] to Woodside-61 St or 46 St-Bliss St and transfer to a Flushing-bound [7].\n\nNotes: Flushing-bound [7] skips 74 St-Broadway, Nov 28 - 29 and Dec 5 - 6, Sat 6:45 AM to Sun 4:00 PM.\nThere will be temporary platforms on the Flushing-bound side at 33 St-Rawson St, 40 St-Lowery St and 46 St-Bliss St\n\nWhat's happening?\nWe're making structural improvements",
+      "routes": [
+        "7"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:29949",
+      "header_text": "In the Bronx, Woodlawn-bound [4] skips Burnside Av",
+      "description_text": "Use nearby 176 St or 183 St stations.\n\nAdditional travel alternatives:\nFor service to this station, take the [4] to 183 St and transfer to a Manhattan-bound train.\n\nFor service from this station, take the [4] to 176 St and transfer to a Woodlawn-bound train.\n\nWhat's happening?\nWe're making station improvements",
+      "routes": [
+        "4"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:29169",
+      "header_text": "In Queens, all [7] trains at Vernon Blvd-Jackson Av and Hunters Point Av board from the Manhattan-bound platform",
+      "description_text": "Note: Some nights, this boarding change will be suspended or begin later because of other work along the [7] line.\n\nWhat's happening?\nTrack maintenance, testing and inspections in the Steinway Tunnel.",
+      "routes": [
+        "7"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:29166",
+      "header_text": "In Queens, all [7] trains at Vernon Blvd-Jackson Av and Hunters Point Av board from the Manhattan-bound platform",
+      "description_text": "Note: Some nights, this boarding change will be suspended or begin later because of other work along the [7] line.\n\nWhat's happening?\nSignal maintenance, testing and inspections in the Steinway Tunnel.",
+      "routes": [
+        "7"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:29084",
+      "header_text": "In Queens, all [7] trains at Hunters Point Av and Vernon Blvd-Jackson Av board from the Flushing-bound platform",
+      "description_text": "Note: Some nights, this boarding change will be suspended or begin later because of other work along the [7] line.\n\nWhat's happening?\nTrack maintenance, testing and inspections in the Steinway Tunnel.",
+      "routes": [
+        "7"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:29082",
+      "header_text": "In Manhattan, all [L] trains at 1 Av and 3 Av board from the Brooklyn-bound platform",
+      "description_text": "Note: Some nights, this boarding change will be suspended or begin later because of other work along the [L] line.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "L"
+      ]
+    },
+    {
+      "id": "lmm:planned_work:29070",
+      "header_text": "In Manhattan, all [L] trains at 3 Av and 1 Av board from the 8 Av-bound platform",
+      "description_text": "Note: Some nights, this boarding change will be suspended or begin later because of other work along the [L] line.\n\nWhat's happening?\nTrack maintenance",
+      "routes": [
+        "L"
+      ]
+    }
+  ]
+}
