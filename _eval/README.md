@@ -9,8 +9,9 @@ one. All numbers below are measured, with the exact commands to reproduce them. 
 ### 1. Frozen snapshot
 `snapshot.py` fetches the live MTA GTFS-realtime subway-alerts feed once and saves it to
 `snapshot.json` (205 alerts, fetched 2026-11-24 - Thanksgiving week). All evaluation runs
-against this one frozen snapshot, not the live feed, so results are reproducible. `main.py`
-(the live service) can load from it instead of the live feed via `ALERTS_SNAPSHOT_FILE=<path>`.
+against this one frozen snapshot, not the live feed, so results are reproducible. The live
+service (`app/gtfs_feed.py`'s `get_current_alerts()`) can load from it instead of the live
+feed via `ALERTS_SNAPSHOT_FILE=<path>`.
 
 ### 2. Question generation and labeling
 - `generate_questions.py --all`: for each of the 205 alerts, `gemini-3.5-flash-lite` writes
