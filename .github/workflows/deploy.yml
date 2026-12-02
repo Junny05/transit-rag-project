@@ -3,6 +3,8 @@ name: Build and Deploy
 on:
   push:
     branches: [main]
+    tags: ["v*"]
+  workflow_dispatch: {}
 
 jobs:
   test:
@@ -46,6 +48,10 @@ jobs:
   deploy:
     needs: build-and-push
     runs-on: ubuntu-latest
+    # EC2 is intentionally stopped to save cost, so deploying on every push to main just
+    # fails and leaves main red. Only deploy when explicitly asked for: a manual run from
+    # the Actions tab, or pushing a version tag (e.g. v1.0.0).
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
     steps:
       - name: Deploy to EC2
         uses: appleboy/ssh-action@v1.0.3

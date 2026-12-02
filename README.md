@@ -10,6 +10,23 @@ A Retrieval-Augmented Generation (RAG) service that answers natural-language que
 
 ...and get answers grounded in the actual live MTA GTFS-Realtime feed — not a hallucinated guess.
 
+## Demo
+
+![Screenshot or GIF of the service answering a question goes here](docs/demo-placeholder.png)
+
+*(placeholder — add a screenshot or short GIF of the Streamlit UI answering a real question)*
+
+The EC2 instance this normally runs on is **stopped to save cost**, so there's no live URL to
+try right now. To bring it back up:
+
+1. Start the EC2 instance from the AWS console (or `aws ec2 start-instances`).
+2. **If no Elastic IP is attached, the instance's public IP changes on every start/stop.** Check
+   the new IP in the console, and if it changed, update the `EC2_HOST` secret in this repo's
+   GitHub Actions settings to match — otherwise the next deploy will SSH to the wrong address.
+   Attaching an Elastic IP avoids this entirely.
+3. Trigger a deploy manually: Actions tab → "Build and Deploy" → "Run workflow" (deploy only
+   runs on a manual trigger or a version tag now, not on every push — see CI/CD below).
+
 ---
 
 ## How it works
@@ -59,7 +76,11 @@ Tests run with a faked embedding model and no real network calls, completing in 
 
 ## CI/CD
 
-GitHub Actions pipeline: **test → build & push Docker image → deploy to EC2**, fully automated on every push to `main`. See [`.github/workflows/`](.github/workflows/).
+GitHub Actions pipeline: **test → build & push Docker image → deploy to EC2**. `test` and
+`build-and-push` run on every push to `main`. `deploy` only runs on a manual trigger
+(workflow_dispatch) or a `v*` version tag — not on every push — since the EC2 instance is
+normally stopped to save cost and a deploy would just fail. See
+[`.github/workflows/`](.github/workflows/).
 
 ## Running it locally
 

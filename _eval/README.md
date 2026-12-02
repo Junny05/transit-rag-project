@@ -127,6 +127,11 @@ every case unambiguously).
 - **95% CIs**: cluster bootstrap (2000 resamples) resampling whole *source alerts*, not
   individual questions, since multiple questions from the same alert aren't independent draws.
 
+Point estimates (hit@1/hit@3/MRR/retrieval_accuracy rates) reproduce exactly across reruns.
+Bootstrap confidence interval bounds reproduce to about +/-0.001 across different numpy
+versions, even with the same fixed random seed - use `_eval/requirements.txt` (pinned) for
+exact CI-bound reproduction.
+
 ### Retrieval ablation (embedding text x k, $0 cost)
 
 Pools ALL non-negative questions in a split (not just headline - includes `line_level_vague`,
