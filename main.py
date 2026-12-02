@@ -5,22 +5,31 @@ from google import genai
 import numpy as np
 from fastapi import FastAPI
 from dotenv import load_dotenv
-import os
+import os, json
 
 load_dotenv()
 api_key = os.getenv("MTA_API_KEY")
 url = "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts"
-response = requests.get(url, headers={"x-api-key": api_key})
 
-feed = gtfs_realtime_pb2.FeedMessage()
-feed.ParseFromString(response.content)
+# ALERTS_SNAPSHOT_FILE: path to a snapshot.json (see _eval/snapshot.py) to load
+# alerts from instead of hitting the live MTA feed. Used for reproducible evals.
+snapshot_path = os.getenv("ALERTS_SNAPSHOT_FILE")
 
 alert_strings = []
 
-for entity in feed.entity:
-    for translation in entity.alert.header_text.translation:
-        if translation.language == "en":
-            alert_strings.append(translation.text)
+if snapshot_path:
+    snapshot = json.load(open(snapshot_path))
+    alert_strings = [a["header_text"] for a in snapshot["alerts"]]
+else:
+    response = requests.get(url, headers={"x-api-key": api_key})
+
+    feed = gtfs_realtime_pb2.FeedMessage()
+    feed.ParseFromString(response.content)
+
+    for entity in feed.entity:
+        for translation in entity.alert.header_text.translation:
+            if translation.language == "en":
+                alert_strings.append(translation.text)
 
 model = SentenceTransformer('all-MiniLM-L6-v2')
 embeddings = model.encode(alert_strings)

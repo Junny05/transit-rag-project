@@ -1,0 +1,36 @@
+{"question": "is the 1 running", "expected_alert_ids": ["lmm:alert:277707:26", "lmm:planned_work:36749", "lmm:planned_work:36269"], "category": "vague", "source": "handwritten", "card_id": "c1", "split": "test"}
+{"question": "whens the 2", "expected_alert_ids": ["lmm:planned_work:36270"], "category": "vague", "source": "handwritten", "card_id": "c2", "split": "dev"}
+{"question": "whens the 3", "expected_alert_ids": ["lmm:planned_work:36498", "lmm:planned_work:36270", "lmm:planned_work:36604", "lmm:planned_work:36515"], "category": "vague", "source": "handwritten", "card_id": "c3", "split": "test"}
+{"question": "when is the 4 coming", "expected_alert_ids": ["lmm:planned_work:36518", "lmm:planned_work:36513"], "category": "vague", "source": "handwritten", "card_id": "c4", "split": "test"}
+{"question": "when is the 5", "expected_alert_ids": ["lmm:planned_work:36008"], "category": "vague", "source": "handwritten", "card_id": "c5", "split": "test"}
+{"question": "is it running", "expected_alert_ids": ["lmm:planned_work:36604", "lmm:planned_work:36520", "lmm:planned_work:36415", "lmm:planned_work:36414", "lmm:planned_work:36412", "lmm:planned_work:36411", "lmm:planned_work:36410", "lmm:planned_work:36276", "lmm:planned_work:36275", "lmm:planned_work:36267", "lmm:planned_work:36261", "lmm:planned_work:36251", "lmm:planned_work:36250", "lmm:planned_work:36249", "lmm:planned_work:36012", "lmm:planned_work:35976", "lmm:planned_work:35386", "lmm:planned_work:35366"], "category": "vague", "source": "handwritten", "card_id": "c6", "split": "test"}
+{"question": "When is the 7", "expected_alert_ids": ["lmm:planned_work:36604", "lmm:planned_work:36506"], "category": "vague", "source": "handwritten", "card_id": "c7", "split": "test"}
+{"question": "What do I have to get on", "expected_alert_ids": [], "category": "vague", "source": "handwritten", "card_id": "c8", "split": "dev"}
+{"question": "Wheres the B rn", "expected_alert_ids": ["lmm:alert:277704:26", "lmm:planned_work:36630", "lmm:planned_work:36540", "lmm:planned_work:36255"], "category": "vague", "source": "handwritten", "card_id": "c9", "split": "dev"}
+{"question": "When is the C coming to this stop", "expected_alert_ids": [], "category": "vague", "source": "handwritten", "card_id": "c10", "split": "dev"}
+{"question": "When is the train near the Barclay center coming", "expected_alert_ids": [], "category": "vague", "source": "handwritten", "card_id": "c11", "split": "dev"}
+{"question": "When is the E going to midtown", "expected_alert_ids": [], "category": "vague", "source": "handwritten", "card_id": "c12", "split": "test"}
+{"question": "Wheres the F train right now", "expected_alert_ids": ["lmm:planned_work:36640"], "category": "vague", "source": "handwritten", "card_id": "c13", "split": "test"}
+{"question": "Where is the G", "expected_alert_ids": ["lmm:planned_work:36604", "lmm:planned_work:36539", "lmm:planned_work:36529", "lmm:planned_work:36528", "lmm:planned_work:36523"], "category": "vague", "source": "handwritten", "card_id": "c14", "split": "test"}
+{"question": "Where is the L currently at 1 Av?", "expected_alert_ids": ["lmm:planned_work:36544"], "category": "station", "source": "handwritten", "card_id": "c26", "split": "dev"}
+{"question": "Where's the A at 163 St-Amsterdam Av", "expected_alert_ids": ["lmm:planned_work:36537", "lmm:planned_work:36386"], "category": "station", "source": "handwritten", "card_id": "c27", "split": "dev"}
+{"question": "When is the next 1 at 238 St", "expected_alert_ids": ["lmm:alert:277707:26", "lmm:planned_work:36634", "lmm:planned_work:36269", "lmm:planned_work:35124"], "category": "station", "source": "handwritten", "card_id": "c28", "split": "test"}
+{"question": "where's the E at 46 St", "expected_alert_ids": [], "category": "station", "source": "handwritten", "card_id": "c29", "split": "test"}
+{"question": "Where is the 1 at 66 St", "expected_alert_ids": ["lmm:planned_work:35124", "lmm:planned_work:36749", "lmm:planned_work:36268", "lmm:planned_work:36408", "lmm:planned_work:36634"], "category": "station", "source": "handwritten", "card_id": "c30", "split": "test"}
+{"question": "Where's the 7 at 90 St", "expected_alert_ids": ["lmm:planned_work:36604", "lmm:planned_work:36401", "lmm:planned_work:31498"], "category": "station", "source": "handwritten", "card_id": "c31", "split": "test"}
+{"question": "Where's the D at 161 St", "expected_alert_ids": ["lmm:planned_work:35772", "lmm:planned_work:35955", "lmm:planned_work:36004"], "category": "station", "source": "handwritten", "card_id": "c32", "split": "test"}
+{"question": "Where's the 6 at Buhre Av", "expected_alert_ids": ["lmm:planned_work:35366"], "category": "station", "source": "handwritten", "card_id": "c33", "split": "dev"}
+{"question": "where is E at Court Sq-23 St", "expected_alert_ids": [], "category": "station", "source": "handwritten", "card_id": "c34", "split": "dev"}
+{"question": "Where is the E at Elmhurst Av", "expected_alert_ids": [], "category": "station", "source": "handwritten", "card_id": "c35", "split": "dev"}
+{"question": "Where is F at Broadway-Lafayette St", "expected_alert_ids": [], "category": "station", "source": "handwritten", "card_id": "c36", "split": "test"}
+{"question": "Is there anything that's affecting my trip", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c41", "split": "dev"}
+{"question": "where's my train", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c42", "split": "test"}
+{"question": "Is there any alerts", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c43", "split": "dev"}
+{"question": "Is there any problems on my trip", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c44", "split": "test"}
+{"question": "Is there any accidents from Journal Square", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c45", "split": "dev"}
+{"question": "Where is the train going to Hoboken", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c46", "split": "dev"}
+{"question": "Where are the trains going to JFK airport", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c47", "split": "test"}
+{"question": "Wheres the LIRR coming at Penn Station", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c48", "split": "dev"}
+{"question": "Where is the Metro-North going to Grand CEntral", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c49", "split": "test"}
+{"question": "I don't see PATH train where is it right now", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c50", "split": "test"}
+{"question": "Where is the NJ transit . Is there any alerts going on right now", "expected_alert_ids": [], "category": "negative", "source": "handwritten", "card_id": "c51", "split": "test"}

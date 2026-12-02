@@ -1,0 +1,644 @@
+{
+  "baseline": {
+    "retrieval_hit1": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.49356223175965663,
+        "ci95": [
+          0.42796563910887425,
+          0.5633187772925764
+        ]
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "rate": 0.2,
+        "ci95": [
+          0.0,
+          0.75
+        ]
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "rate": 0.5833333333333334,
+        "ci95": [
+          0.16666666666666666,
+          0.9166666666666666
+        ]
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "rate": 0.36764705882352944,
+        "ci95": [
+          0.25,
+          0.484375
+        ]
+      },
+      "handwritten|vague": {
+        "n": 2,
+        "rate": 0.5,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "handwritten|station": {
+        "n": 3,
+        "rate": 0.3333333333333333,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "HEADLINE": {
+        "n": 88,
+        "rate": 0.38636363636363635,
+        "ci95": [
+          0.27710843373493976,
+          0.49411764705882355
+        ]
+      }
+    },
+    "retrieval_hit3": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.648068669527897,
+        "ci95": [
+          0.5882289825801565,
+          0.7091728521598254
+        ]
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "rate": 0.2,
+        "ci95": [
+          0.0,
+          0.75
+        ]
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "rate": 0.6666666666666666,
+        "ci95": [
+          0.25,
+          1.0
+        ]
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "rate": 0.4411764705882353,
+        "ci95": [
+          0.3194444444444444,
+          0.5588235294117647
+        ]
+      },
+      "handwritten|vague": {
+        "n": 2,
+        "rate": 0.5,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "handwritten|station": {
+        "n": 3,
+        "rate": 0.3333333333333333,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "HEADLINE": {
+        "n": 88,
+        "rate": 0.45454545454545453,
+        "ci95": [
+          0.34065934065934067,
+          0.5647058823529412
+        ]
+      }
+    },
+    "retrieval_mrr": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.5600858369098712,
+        "ci95": [
+          0.5007173687038594,
+          0.6223749181580095
+        ]
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "rate": 0.2,
+        "ci95": [
+          0.0,
+          0.75
+        ]
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "rate": 0.625,
+        "ci95": [
+          0.20833333333333334,
+          0.9166666666666666
+        ]
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "rate": 0.40196078431372545,
+        "ci95": [
+          0.2867552126484396,
+          0.5126262626262627
+        ]
+      },
+      "handwritten|vague": {
+        "n": 2,
+        "rate": 0.5,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "handwritten|station": {
+        "n": 3,
+        "rate": 0.3333333333333333,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "HEADLINE": {
+        "n": 88,
+        "rate": 0.4185606060606061,
+        "ci95": [
+          0.30950351731601733,
+          0.5251937984496123
+        ]
+      }
+    },
+    "retrieval_accuracy": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.49356223175965663,
+        "ci95": [
+          0.42796563910887425,
+          0.5633187772925764
+        ]
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "rate": 0.2,
+        "ci95": [
+          0.0,
+          0.75
+        ]
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "rate": 0.5833333333333334,
+        "ci95": [
+          0.16666666666666666,
+          0.9166666666666666
+        ]
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "rate": 0.36764705882352944,
+        "ci95": [
+          0.25,
+          0.484375
+        ]
+      },
+      "handwritten|vague": {
+        "n": 2,
+        "rate": 0.5,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "handwritten|station": {
+        "n": 3,
+        "rate": 0.3333333333333333,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "HEADLINE": {
+        "n": 88,
+        "rate": 0.38636363636363635,
+        "ci95": [
+          0.27710843373493976,
+          0.49411764705882355
+        ]
+      }
+    },
+    "line_level_frac_on_line": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "mean": 0.49356223175965663
+      }
+    },
+    "line_level_rank_first_on_line": {
+      "generated_vague|line_level_vague": {
+        "n": 115,
+        "mean": 1.0
+      }
+    },
+    "wrong_line_rate_DESCRIPTIVE_ONLY": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.5064377682403434,
+        "ci95": [
+          0.4366812227074236,
+          0.5720343608911258
+        ]
+      }
+    },
+    "negative_said_dont_know": {
+      "generated_negative|n/a": {
+        "n": 13,
+        "rate": 0.9230769230769231,
+        "ci95": [
+          0.7692307692307693,
+          1.0
+        ]
+      },
+      "handwritten|negative": {
+        "n": 5,
+        "rate": 0.6,
+        "ci95": [
+          0.2,
+          1.0
+        ]
+      }
+    },
+    "latency": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "median_s": 2.2242521670123097,
+        "p95_s": 5.375866192189272
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "median_s": 2.5553436249902006,
+        "p95_s": 3.862168016604846
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "median_s": 2.1815932499885093,
+        "p95_s": 5.155754889536183
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "median_s": 2.24710895800672,
+        "p95_s": 6.401344652293481
+      },
+      "generated_negative|n/a": {
+        "n": 13,
+        "median_s": 1.9377127079933416,
+        "p95_s": 5.164176199788926
+      },
+      "handwritten|vague": {
+        "n": 5,
+        "median_s": 2.3555026249960065,
+        "p95_s": 3.923508258606307
+      },
+      "handwritten|station": {
+        "n": 5,
+        "median_s": 2.639001208008267,
+        "p95_s": 4.474874099809676
+      },
+      "handwritten|negative": {
+        "n": 5,
+        "median_s": 2.328119708021404,
+        "p95_s": 2.6753495666082014
+      },
+      "HEADLINE": {
+        "n": 90,
+        "median_s": 2.24710895800672,
+        "p95_s": 5.613544593885307
+      }
+    }
+  },
+  "B": {
+    "retrieval_hit1": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.41630901287553645,
+        "ci95": [
+          0.3463203463203463,
+          0.48917748917748916
+        ]
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "rate": 0.2,
+        "ci95": [
+          0.0,
+          0.75
+        ]
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "rate": 0.5833333333333334,
+        "ci95": [
+          0.16666666666666666,
+          0.9166666666666666
+        ]
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "rate": 0.29411764705882354,
+        "ci95": [
+          0.19117647058823528,
+          0.39705882352941174
+        ]
+      },
+      "handwritten|vague": {
+        "n": 2,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "handwritten|station": {
+        "n": 3,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "HEADLINE": {
+        "n": 88,
+        "rate": 0.3181818181818182,
+        "ci95": [
+          0.20688718140929535,
+          0.4186046511627907
+        ]
+      }
+    },
+    "retrieval_hit3": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.6094420600858369,
+        "ci95": [
+          0.5413173947264857,
+          0.679028379028379
+        ]
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "rate": 0.2,
+        "ci95": [
+          0.0,
+          0.75
+        ]
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "rate": 0.6666666666666666,
+        "ci95": [
+          0.25,
+          1.0
+        ]
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "rate": 0.4117647058823529,
+        "ci95": [
+          0.3,
+          0.5230769230769231
+        ]
+      },
+      "handwritten|vague": {
+        "n": 2,
+        "rate": 0.5,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "handwritten|station": {
+        "n": 3,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "HEADLINE": {
+        "n": 88,
+        "rate": 0.42045454545454547,
+        "ci95": [
+          0.3048647932131495,
+          0.5308738425925925
+        ]
+      }
+    },
+    "retrieval_mrr": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.4985693848354793,
+        "ci95": [
+          0.4336112750885478,
+          0.5657707679773154
+        ]
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "rate": 0.2,
+        "ci95": [
+          0.0,
+          0.75
+        ]
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "rate": 0.625,
+        "ci95": [
+          0.20833333333333334,
+          0.9166666666666666
+        ]
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "rate": 0.34068627450980393,
+        "ci95": [
+          0.24073412698412697,
+          0.44358974358974357
+        ]
+      },
+      "handwritten|vague": {
+        "n": 2,
+        "rate": 0.25,
+        "ci95": [
+          0.0,
+          0.5
+        ]
+      },
+      "handwritten|station": {
+        "n": 3,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "HEADLINE": {
+        "n": 88,
+        "rate": 0.35984848484848486,
+        "ci95": [
+          0.2508955857385399,
+          0.463774291831357
+        ]
+      }
+    },
+    "retrieval_accuracy": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.6094420600858369,
+        "ci95": [
+          0.5413173947264857,
+          0.679028379028379
+        ]
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "rate": 0.2,
+        "ci95": [
+          0.0,
+          0.75
+        ]
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "rate": 0.6666666666666666,
+        "ci95": [
+          0.25,
+          1.0
+        ]
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "rate": 0.4117647058823529,
+        "ci95": [
+          0.3,
+          0.5230769230769231
+        ]
+      },
+      "handwritten|vague": {
+        "n": 2,
+        "rate": 0.5,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "handwritten|station": {
+        "n": 3,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "HEADLINE": {
+        "n": 88,
+        "rate": 0.42045454545454547,
+        "ci95": [
+          0.3048647932131495,
+          0.5308738425925925
+        ]
+      }
+    },
+    "line_level_frac_on_line": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "mean": 0.3619456366237482
+      }
+    },
+    "line_level_rank_first_on_line": {
+      "generated_vague|line_level_vague": {
+        "n": 142,
+        "mean": 1.4577464788732395
+      }
+    },
+    "wrong_line_rate_DESCRIPTIVE_ONLY": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "rate": 0.871244635193133,
+        "ci95": [
+          0.8157894736842105,
+          0.9195042372881356
+        ]
+      }
+    },
+    "negative_said_dont_know": {
+      "generated_negative|n/a": {
+        "n": 13,
+        "rate": 0.8461538461538461,
+        "ci95": [
+          0.6153846153846154,
+          1.0
+        ]
+      },
+      "handwritten|negative": {
+        "n": 5,
+        "rate": 0.6,
+        "ci95": [
+          0.2,
+          1.0
+        ]
+      }
+    },
+    "latency": {
+      "generated_vague|line_level_vague": {
+        "n": 233,
+        "median_s": 2.9204619170050137,
+        "p95_s": 7.534999900200636
+      },
+      "generated|specific_unique": {
+        "n": 5,
+        "median_s": 3.56027416701545,
+        "p95_s": 4.2925663582049305
+      },
+      "generated|line_expanded": {
+        "n": 12,
+        "median_s": 2.6113622289994964,
+        "p95_s": 7.083250501897416
+      },
+      "generated|station_expanded": {
+        "n": 68,
+        "median_s": 2.805940083504538,
+        "p95_s": 5.50553264550108
+      },
+      "generated_negative|n/a": {
+        "n": 13,
+        "median_s": 2.0993759999983013,
+        "p95_s": 4.028735324984879
+      },
+      "handwritten|vague": {
+        "n": 5,
+        "median_s": 2.9636456670123152,
+        "p95_s": 3.901302457985002
+      },
+      "handwritten|station": {
+        "n": 5,
+        "median_s": 4.856555500009563,
+        "p95_s": 5.618272500386229
+      },
+      "handwritten|negative": {
+        "n": 5,
+        "median_s": 2.5304442910128273,
+        "p95_s": 4.779737350379582
+      },
+      "HEADLINE": {
+        "n": 90,
+        "median_s": 2.8241365004942054,
+        "p95_s": 5.613359172946366
+      }
+    }
+  }
+}
