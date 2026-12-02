@@ -1,3 +1,4 @@
 .env
 transit-rag-project.ipynb
 .DS_Store
+__pycache__/
