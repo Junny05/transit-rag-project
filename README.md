@@ -10,12 +10,6 @@ A Retrieval-Augmented Generation (RAG) service that answers natural-language que
 
 ...and get answers grounded in the actual live MTA GTFS-Realtime feed — not a hallucinated guess.
 
-## Demo
-
-*(no screenshot yet — to add one: run the backend locally with `ALERTS_SNAPSHOT_FILE` set to
-`_eval/snapshot.json`, start `streamlit_app.py`, ask it a question, and save the screenshot or
-a short GIF as `docs/demo.png`)*
-
 The EC2 instance this normally runs on is **stopped to save cost**, so there's no live URL to
 try right now. To bring it back up:
 
